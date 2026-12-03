@@ -1,0 +1,4026 @@
+{
+  "title": "鹈鹕阿兜与顺风邮局",
+  "tempo": 1.36,
+  "chapters": [
+    {
+      "number": 1,
+      "title": "旧邮袋里的海风",
+      "start": 11.0,
+      "title_duration": 3.6,
+      "scenes": [
+        {
+          "index": 1,
+          "background": "postoffice",
+          "mood": "清晨的邮局忙碌又明亮",
+          "start": 14.6,
+          "lines": [
+            {
+              "speaker": "narrator",
+              "text": "清晨的顺风邮局醒得很早，窗台上的风铃随着开门声轻轻摇晃。",
+              "pose": "stand",
+              "id": "c01s01l01",
+              "audio": "audio/lines_v2/c01s01l01.wav",
+              "start": 15.25,
+              "duration": 5.120313,
+              "gap": 0.24,
+              "end": 20.370313
+            },
+            {
+              "speaker": "narrator",
+              "text": "阿兜把一摞摞信件按地区分好，青绿围巾在白羽毛边整整齐齐。",
+              "pose": "work",
+              "id": "c01s01l02",
+              "audio": "audio/lines_v2/c01s01l02.wav",
+              "start": 20.610313,
+              "duration": 5.311708,
+              "gap": 0.24,
+              "end": 25.922021
+            },
+            {
+              "speaker": "adou",
+              "text": "镇东三封，磨坊两封，还有一封要送给总把门牌擦得发亮的面包店。",
+              "pose": "think",
+              "id": "c01s01l03",
+              "audio": "audio/lines_v2/c01s01l03.wav",
+              "start": 26.162021000000003,
+              "duration": 5.519063,
+              "gap": 0.2,
+              "end": 31.681084000000002
+            },
+            {
+              "speaker": "bailu",
+              "text": "先喝口热粥再忙吧，今天北风来得急，旧邮袋也得重新检查一遍。",
+              "pose": "stand",
+              "id": "c01s01l04",
+              "audio": "audio/lines_v2/c01s01l04.wav",
+              "start": 31.881084,
+              "duration": 5.3325,
+              "gap": 0.2,
+              "end": 37.213584
+            },
+            {
+              "speaker": "narrator",
+              "text": "白鹭站长指了指墙角的旧邮袋，袋口磨出了毛边，铜扣也失去了光泽。",
+              "pose": "stand",
+              "id": "c01s01l05",
+              "audio": "audio/lines_v2/c01s01l05.wav",
+              "start": 37.413584,
+              "duration": 5.571146,
+              "gap": 0.24,
+              "end": 42.98473
+            },
+            {
+              "speaker": "adou",
+              "text": "这个袋子跟我去过石桥和果园，它的肚子里总藏着几张漏掉的邮票。",
+              "pose": "happy",
+              "id": "c01s01l06",
+              "audio": "audio/lines_v2/c01s01l06.wav",
+              "start": 43.22473,
+              "duration": 5.174146,
+              "gap": 0.2,
+              "end": 48.398876
+            },
+            {
+              "speaker": "narrator",
+              "text": "阿兜把手伸进夹层，指尖碰到一个硬硬的纸角，便小心地抽了出来。",
+              "pose": "work",
+              "id": "c01s01l07",
+              "audio": "audio/lines_v2/c01s01l07.wav",
+              "start": 48.598876000000004,
+              "duration": 5.360042,
+              "gap": 0.24,
+              "end": 53.958918000000004
+            },
+            {
+              "speaker": "adou",
+              "text": "咦，这里卡着一封信，信封都发黄了，地址却还写得很清楚。",
+              "pose": "sad",
+              "id": "c01s01l08",
+              "audio": "audio/lines_v2/c01s01l08.wav",
+              "start": 54.198918000000006,
+              "duration": 5.0685,
+              "gap": 0.2,
+              "end": 59.267418000000006
+            },
+            {
+              "speaker": "bailu",
+              "text": "让我看看，收件人是灯塔的陶爷爷，寄信人那一栏写着小帆。",
+              "pose": "think",
+              "id": "c01s01l09",
+              "audio": "audio/lines_v2/c01s01l09.wav",
+              "start": 59.46741800000001,
+              "duration": 5.045042,
+              "gap": 0.2,
+              "end": 64.51246
+            },
+            {
+              "speaker": "narrator",
+              "text": "磨破的信封角露出半行字，能看见海风号和北风初起，还有一个匆匆画下的船锚。",
+              "pose": "stand",
+              "id": "c01s01l10",
+              "audio": "audio/lines_v2/c01s01l10.wav",
+              "start": 64.71246000000001,
+              "duration": 6.606979,
+              "gap": 0.24,
+              "end": 71.319439
+            },
+            {
+              "speaker": "bailu",
+              "text": "小帆是陶爷爷的孙女，也是海风号的船长，她每次远航都会给爷爷写信。",
+              "pose": "sad",
+              "id": "c01s01l11",
+              "audio": "audio/lines_v2/c01s01l11.wav",
+              "start": 71.55943900000001,
+              "duration": 5.888958,
+              "gap": 0.2,
+              "end": 77.44839700000001
+            },
+            {
+              "speaker": "narrator",
+              "text": "阿兜把信封举到窗边，邮戳是三天前的，边角却已在夹层里磨得发黄。",
+              "pose": "think",
+              "id": "c01s01l12",
+              "audio": "audio/lines_v2/c01s01l12.wav",
+              "start": 77.64839700000002,
+              "duration": 5.859208,
+              "gap": 0.24,
+              "end": 83.50760500000001
+            },
+            {
+              "speaker": "bailu",
+              "text": "小帆船长一定很惦记爷爷，这封信也许比一篮新鲜的鱼还要重要。",
+              "pose": "sad",
+              "id": "c01s01l13",
+              "audio": "audio/lines_v2/c01s01l13.wav",
+              "start": 83.74760500000002,
+              "duration": 5.3615,
+              "gap": 0.2,
+              "end": 89.10910500000003
+            },
+            {
+              "speaker": "adou",
+              "text": "那就不能让它继续躺在这里了，我今天就把信送到灯塔去。",
+              "pose": "stand",
+              "id": "c01s01l14",
+              "audio": "audio/lines_v2/c01s01l14.wav",
+              "start": 89.30910500000002,
+              "duration": 4.59,
+              "gap": 0.2,
+              "end": 93.89910500000002
+            }
+          ],
+          "duration": 80.34910500000002,
+          "end": 94.94910500000002
+        },
+        {
+          "index": 2,
+          "background": "postoffice",
+          "mood": "担心与决心在屋里打转",
+          "start": 94.94910500000002,
+          "lines": [
+            {
+              "speaker": "bailu",
+              "text": "灯塔离这里很远，要经过风车坡、迷雾森林和雨谷，傍晚前未必能赶到。",
+              "pose": "think",
+              "id": "c01s02l01",
+              "audio": "audio/lines_v2/c01s02l01.wav",
+              "start": 95.59910500000002,
+              "duration": 6.128979,
+              "gap": 0.2,
+              "end": 101.72808400000002
+            },
+            {
+              "speaker": "adou",
+              "text": "我骑叮当去，车轮转得快，说不定还能赶上灯塔的晚饭时间。",
+              "pose": "happy",
+              "id": "c01s02l02",
+              "audio": "audio/lines_v2/c01s02l02.wav",
+              "start": 101.92808400000003,
+              "duration": 4.962833,
+              "gap": 0.2,
+              "end": 106.89091700000003
+            },
+            {
+              "speaker": "bailu",
+              "text": "别只想着快，北风把路标吹乱了，雨谷的溪水也会上涨。",
+              "pose": "sad",
+              "id": "c01s02l03",
+              "audio": "audio/lines_v2/c01s02l03.wav",
+              "start": 107.09091700000003,
+              "duration": 4.747021,
+              "gap": 0.2,
+              "end": 111.83793800000004
+            },
+            {
+              "speaker": "narrator",
+              "text": "白鹭站长取出一张旧地图，又把一小卷结实的绳子放进阿兜的深蓝邮包。",
+              "pose": "work",
+              "id": "c01s02l04",
+              "audio": "audio/lines_v2/c01s02l04.wav",
+              "start": 112.03793800000004,
+              "duration": 5.753646,
+              "gap": 0.24,
+              "end": 117.79158400000004
+            },
+            {
+              "speaker": "bailu",
+              "text": "送信重要，平安也重要，遇到过不去的地方，就停下来找人帮忙。",
+              "pose": "stand",
+              "id": "c01s02l05",
+              "audio": "audio/lines_v2/c01s02l05.wav",
+              "start": 118.03158400000004,
+              "duration": 5.256021,
+              "gap": 0.2,
+              "end": 123.28760500000004
+            },
+            {
+              "speaker": "adou",
+              "text": "我记住了，不过陶爷爷等这封信，也许已经等了很久。",
+              "pose": "sad",
+              "id": "c01s02l06",
+              "audio": "audio/lines_v2/c01s02l06.wav",
+              "start": 123.48760500000003,
+              "duration": 4.540188,
+              "gap": 0.2,
+              "end": 128.02779300000003
+            },
+            {
+              "speaker": "narrator",
+              "text": "阿兜把信装进防水的小油布袋，又把它放在邮包最里层，轻轻按了按。",
+              "pose": "work",
+              "id": "c01s02l07",
+              "audio": "audio/lines_v2/c01s02l07.wav",
+              "start": 128.22779300000002,
+              "duration": 5.522813,
+              "gap": 0.24,
+              "end": 133.75060600000003
+            },
+            {
+              "speaker": "bailu",
+              "text": "信封已经破了，别让雨水再碰湿它，也别替陶爷爷先读里面的话。",
+              "pose": "think",
+              "id": "c01s02l08",
+              "audio": "audio/lines_v2/c01s02l08.wav",
+              "start": 133.990606,
+              "duration": 5.3035,
+              "gap": 0.2,
+              "end": 139.294106
+            },
+            {
+              "speaker": "adou",
+              "text": "放心吧，我只负责把信完好地送到，读信的时间留给爷爷。",
+              "pose": "stand",
+              "id": "c01s02l09",
+              "audio": "audio/lines_v2/c01s02l09.wav",
+              "start": 139.49410600000002,
+              "duration": 4.59,
+              "gap": 0.2,
+              "end": 144.08410600000002
+            },
+            {
+              "speaker": "bailu",
+              "text": "还有，灯塔附近风大，别把信一直拿在手里，进了屋再取出来。",
+              "pose": "think",
+              "id": "c01s02l10",
+              "audio": "audio/lines_v2/c01s02l10.wav",
+              "start": 144.284106,
+              "duration": 5.198,
+              "gap": 0.2,
+              "end": 149.48210600000002
+            },
+            {
+              "speaker": "adou",
+              "text": "我给它留了最干的位置，连邮包底部的小洞也在昨天补好了。",
+              "pose": "happy",
+              "id": "c01s02l11",
+              "audio": "audio/lines_v2/c01s02l11.wav",
+              "start": 149.682106,
+              "duration": 4.562063,
+              "gap": 0.2,
+              "end": 154.244169
+            },
+            {
+              "speaker": "narrator",
+              "text": "门外忽然传来叮铃叮铃的铃声，一个棕色的身影推着小车探进头来。",
+              "pose": "happy",
+              "id": "c01s02l12",
+              "audio": "audio/lines_v2/c01s02l12.wav",
+              "start": 154.44416900000002,
+              "duration": 5.283104,
+              "gap": 0.24,
+              "end": 159.72727300000003
+            },
+            {
+              "speaker": "xiaoman",
+              "text": "阿兜，我刚修好你的车铃，你怎么又摆出一副要去天涯海角的样子？",
+              "pose": "happy",
+              "id": "c01s02l13",
+              "audio": "audio/lines_v2/c01s02l13.wav",
+              "start": 159.967273,
+              "duration": 5.304438,
+              "gap": 0.2,
+              "end": 165.271711
+            },
+            {
+              "speaker": "adou",
+              "text": "我要去灯塔送一封迟到的信，你愿意陪我走一段吗？",
+              "pose": "happy",
+              "id": "c01s02l14",
+              "audio": "audio/lines_v2/c01s02l14.wav",
+              "start": 165.471711,
+              "duration": 3.983958,
+              "gap": 0.2,
+              "end": 169.455669
+            }
+          ],
+          "duration": 75.55656399999997,
+          "end": 170.50566899999998
+        },
+        {
+          "index": 3,
+          "background": "town",
+          "mood": "伙伴加入，出发带着笑声",
+          "start": 170.50566899999998,
+          "lines": [
+            {
+              "speaker": "xiaoman",
+              "text": "当然愿意，不过先让我检查刹车，你的叮当可不能只靠铃声吓人。",
+              "pose": "work",
+              "id": "c01s03l01",
+              "audio": "audio/lines_v2/c01s03l01.wav",
+              "start": 171.155669,
+              "duration": 5.304438,
+              "gap": 0.2,
+              "end": 176.460107
+            },
+            {
+              "speaker": "narrator",
+              "text": "小满是一只棕色的小海獭，红围巾衬着奶油色的脸颊，干什么都很利落。",
+              "pose": "happy",
+              "id": "c01s03l02",
+              "audio": "audio/lines_v2/c01s03l02.wav",
+              "start": 176.66010699999998,
+              "duration": 5.733938,
+              "gap": 0.24,
+              "end": 182.39404499999998
+            },
+            {
+              "speaker": "narrator",
+              "text": "他蹲在自行车旁拧了拧螺丝，又给链条上了点油，车轮立刻轻快地转起来。",
+              "pose": "work",
+              "id": "c01s03l03",
+              "audio": "audio/lines_v2/c01s03l03.wav",
+              "start": 182.634045,
+              "duration": 5.916438,
+              "gap": 0.24,
+              "end": 188.55048299999999
+            },
+            {
+              "speaker": "adou",
+              "text": "叮当，叮当，听起来它已经准备好翻过整座风车坡了。",
+              "pose": "happy",
+              "id": "c01s03l04",
+              "audio": "audio/lines_v2/c01s03l04.wav",
+              "start": 188.790483,
+              "duration": 4.406604,
+              "gap": 0.2,
+              "end": 193.19708699999998
+            },
+            {
+              "speaker": "xiaoman",
+              "text": "你负责握车把，我负责看路，顺便在你冲进泥坑前提醒你。",
+              "pose": "happy",
+              "id": "c01s03l05",
+              "audio": "audio/lines_v2/c01s03l05.wav",
+              "start": 193.397087,
+              "duration": 4.826729,
+              "gap": 0.2,
+              "end": 198.223816
+            },
+            {
+              "speaker": "adou",
+              "text": "上次那个泥坑是意外，它突然出现在路中间，还长得特别像一块软草地。",
+              "pose": "sad",
+              "id": "c01s03l06",
+              "audio": "audio/lines_v2/c01s03l06.wav",
+              "start": 198.423816,
+              "duration": 5.808104,
+              "gap": 0.2,
+              "end": 204.23192
+            },
+            {
+              "speaker": "narrator",
+              "text": "阿兜跨上旧自行车，小满坐在后座的工具筐旁，两人向白鹭站长挥手。",
+              "pose": "ride",
+              "id": "c01s03l07",
+              "audio": "audio/lines_v2/c01s03l07.wav",
+              "start": 204.43192,
+              "duration": 5.753646,
+              "gap": 0.24,
+              "end": 210.185566
+            },
+            {
+              "speaker": "bailu",
+              "text": "日落前若到不了灯塔，就在可靠的地方借宿，不要赶夜路。",
+              "pose": "stand",
+              "id": "c01s03l08",
+              "audio": "audio/lines_v2/c01s03l08.wav",
+              "start": 210.425566,
+              "duration": 4.699542,
+              "gap": 0.2,
+              "end": 215.125108
+            },
+            {
+              "speaker": "adou",
+              "text": "知道啦，站长，我们会把信和自己都平平安安地带到。",
+              "pose": "ride",
+              "id": "c01s03l09",
+              "audio": "audio/lines_v2/c01s03l09.wav",
+              "start": 215.325108,
+              "duration": 4.195271,
+              "gap": 0.2,
+              "end": 219.520379
+            },
+            {
+              "speaker": "narrator",
+              "text": "车筐里放着小满的工具袋，袋口露出一把小扳手和一卷亮晶晶的铜丝。",
+              "pose": "work",
+              "id": "c01s03l10",
+              "audio": "audio/lines_v2/c01s03l10.wav",
+              "start": 219.720379,
+              "duration": 5.733938,
+              "gap": 0.24,
+              "end": 225.454317
+            },
+            {
+              "speaker": "xiaoman",
+              "text": "等回来时，我们给叮当装个新车铃，让它的声音能绕过三道山梁。",
+              "pose": "happy",
+              "id": "c01s03l11",
+              "audio": "audio/lines_v2/c01s03l11.wav",
+              "start": 225.694317,
+              "duration": 5.382833,
+              "gap": 0.2,
+              "end": 231.07715000000002
+            },
+            {
+              "speaker": "narrator",
+              "text": "自行车驶过石桥，北风吹起阿兜的青绿围巾，也把远处的风车吹得缓缓转动。",
+              "pose": "ride",
+              "id": "c01s03l12",
+              "audio": "audio/lines_v2/c01s03l12.wav",
+              "start": 231.27715,
+              "duration": 6.261708,
+              "gap": 0.24,
+              "end": 237.538858
+            },
+            {
+              "speaker": "xiaoman",
+              "text": "风车坡的叶子都翻白了，看样子森林里的雾不会太轻。",
+              "pose": "think",
+              "id": "c01s03l13",
+              "audio": "audio/lines_v2/c01s03l13.wav",
+              "start": 237.778858,
+              "duration": 4.40375,
+              "gap": 0.2,
+              "end": 242.18260800000002
+            },
+            {
+              "speaker": "adou",
+              "text": "那我们先去找阿栗，他修过风车，一定知道哪条路最稳当。",
+              "pose": "ride",
+              "id": "c01s03l14",
+              "audio": "audio/lines_v2/c01s03l14.wav",
+              "start": 242.382608,
+              "duration": 4.645854,
+              "gap": 0.2,
+              "end": 247.028462
+            }
+          ],
+          "duration": 77.57279300000002,
+          "end": 248.078462
+        }
+      ],
+      "end": 248.078462,
+      "duration": 237.078462
+    },
+    {
+      "number": 2,
+      "title": "风车坡的橡果灯",
+      "start": 248.078462,
+      "title_duration": 3.6,
+      "scenes": [
+        {
+          "index": 1,
+          "background": "windmill",
+          "mood": "风车停转，坡上有些忙乱",
+          "start": 251.678462,
+          "lines": [
+            {
+              "speaker": "narrator",
+              "text": "风车坡上的大风车停在半空，几片帆叶耷拉着，像忘了怎么挥手。",
+              "pose": "stand",
+              "id": "c02s01l01",
+              "audio": "audio/lines_v2/c02s01l01.wav",
+              "start": 252.328462,
+              "duration": 5.331438,
+              "gap": 0.24,
+              "end": 257.6599
+            },
+            {
+              "speaker": "narrator",
+              "text": "红棕色松鼠阿栗围着木梯打转，尾巴上沾着木屑，脸颊鼓得圆圆的。",
+              "pose": "work",
+              "id": "c02s01l02",
+              "audio": "audio/lines_v2/c02s01l02.wav",
+              "start": 257.8999,
+              "duration": 5.465604,
+              "gap": 0.24,
+              "end": 263.365504
+            },
+            {
+              "speaker": "adou",
+              "text": "阿栗，需要帮忙吗？我可以扶梯子，也可以帮你递工具。",
+              "pose": "stand",
+              "id": "c02s01l03",
+              "audio": "audio/lines_v2/c02s01l03.wav",
+              "start": 263.605504,
+              "duration": 4.540188,
+              "gap": 0.2,
+              "end": 268.145692
+            },
+            {
+              "speaker": "ali",
+              "text": "来得正好，风车轴卡住了，我一个人扶得住木板，却腾不出手来拔销子。",
+              "pose": "sad",
+              "id": "c02s01l04",
+              "audio": "audio/lines_v2/c02s01l04.wav",
+              "start": 268.345692,
+              "duration": 5.672063,
+              "gap": 0.2,
+              "end": 274.01775499999997
+            },
+            {
+              "speaker": "xiaoman",
+              "text": "让我看看，这个销子被雨水泡胀了，硬拔只会把木孔弄裂。",
+              "pose": "think",
+              "id": "c02s01l05",
+              "audio": "audio/lines_v2/c02s01l05.wav",
+              "start": 274.217755,
+              "duration": 4.775708,
+              "gap": 0.2,
+              "end": 278.993463
+            },
+            {
+              "speaker": "ali",
+              "text": "我试过用锤子敲，它反而咬得更紧，风车一停，磨房的豆子都排起队了。",
+              "pose": "sad",
+              "id": "c02s01l06",
+              "audio": "audio/lines_v2/c02s01l06.wav",
+              "start": 279.193463,
+              "duration": 5.859313,
+              "gap": 0.2,
+              "end": 285.052776
+            },
+            {
+              "speaker": "adou",
+              "text": "先别敲，我骑车时遇到过类似的事，越着急踩踏板，链条越不肯动。",
+              "pose": "think",
+              "id": "c02s01l07",
+              "audio": "audio/lines_v2/c02s01l07.wav",
+              "start": 285.252776,
+              "duration": 5.674521,
+              "gap": 0.2,
+              "end": 290.927297
+            },
+            {
+              "speaker": "xiaoman",
+              "text": "对，先把旁边的木楔松开，再慢慢把销子退出来，阿栗你稳住帆叶。",
+              "pose": "work",
+              "id": "c02s01l08",
+              "audio": "audio/lines_v2/c02s01l08.wav",
+              "start": 291.127297,
+              "duration": 5.672708,
+              "gap": 0.2,
+              "end": 296.800005
+            },
+            {
+              "speaker": "narrator",
+              "text": "阿兜用肩膀顶住长木板，小满把薄薄的垫片塞进缝隙，阿栗轻轻转动木轴。",
+              "pose": "work",
+              "id": "c02s01l09",
+              "audio": "audio/lines_v2/c02s01l09.wav",
+              "start": 297.000005,
+              "duration": 6.204479,
+              "gap": 0.24,
+              "end": 303.204484
+            },
+            {
+              "speaker": "narrator",
+              "text": "只听咔的一声，胀住的木销松了出来，三片帆叶重新迎着风展开。",
+              "pose": "happy",
+              "id": "c02s01l10",
+              "audio": "audio/lines_v2/c02s01l10.wav",
+              "start": 303.444484,
+              "duration": 5.197271,
+              "gap": 0.24,
+              "end": 308.641755
+            },
+            {
+              "speaker": "ali",
+              "text": "动了，动了！你们这一来，风车总算不用继续装成大石头啦。",
+              "pose": "happy",
+              "id": "c02s01l11",
+              "audio": "audio/lines_v2/c02s01l11.wav",
+              "start": 308.881755,
+              "duration": 4.880146,
+              "gap": 0.2,
+              "end": 313.761901
+            },
+            {
+              "speaker": "adou",
+              "text": "其实我主要负责稳住，真正让它听话的是你们的巧办法。",
+              "pose": "happy",
+              "id": "c02s01l12",
+              "audio": "audio/lines_v2/c02s01l12.wav",
+              "start": 313.961901,
+              "duration": 4.645854,
+              "gap": 0.2,
+              "end": 318.607755
+            },
+            {
+              "speaker": "ali",
+              "text": "先别忙着谦虚，磨房的豆子要是再等下去，恐怕要在篮子里发芽了。",
+              "pose": "happy",
+              "id": "c02s01l13",
+              "audio": "audio/lines_v2/c02s01l13.wav",
+              "start": 318.807755,
+              "duration": 5.514813,
+              "gap": 0.2,
+              "end": 324.322568
+            },
+            {
+              "speaker": "narrator",
+              "text": "阿栗说完自己先笑起来，转身把一袋袋黄豆搬到磨盘边。",
+              "pose": "work",
+              "id": "c02s01l14",
+              "audio": "audio/lines_v2/c02s01l14.wav",
+              "start": 324.522568,
+              "duration": 4.726708,
+              "gap": 0.24,
+              "end": 329.24927599999995
+            }
+          ],
+          "duration": 78.66081399999999,
+          "end": 330.339276
+        },
+        {
+          "index": 2,
+          "background": "windmill",
+          "mood": "修好风车，也修好指路牌",
+          "start": 330.339276,
+          "lines": [
+            {
+              "speaker": "narrator",
+              "text": "风车重新转动，磨房里传来均匀的沙沙声，阿栗端出三杯温热的果茶。",
+              "pose": "happy",
+              "id": "c02s02l01",
+              "audio": "audio/lines_v2/c02s02l01.wav",
+              "start": 330.98927599999996,
+              "duration": 5.705313,
+              "gap": 0.24,
+              "end": 336.69458899999995
+            },
+            {
+              "speaker": "ali",
+              "text": "喝一点再上路吧，你们的鼻子都被风吹红了，像三颗熟透的小果子。",
+              "pose": "happy",
+              "id": "c02s02l02",
+              "audio": "audio/lines_v2/c02s02l02.wav",
+              "start": 336.93458899999996,
+              "duration": 5.276104,
+              "gap": 0.2,
+              "end": 342.21069299999994
+            },
+            {
+              "speaker": "xiaoman",
+              "text": "那我可不客气，正好尝尝你说的能让人想出好办法的果茶。",
+              "pose": "happy",
+              "id": "c02s02l03",
+              "audio": "audio/lines_v2/c02s02l03.wav",
+              "start": 342.410693,
+              "duration": 4.775708,
+              "gap": 0.2,
+              "end": 347.186401
+            },
+            {
+              "speaker": "adou",
+              "text": "我的鼻子才没有那么红，顶多像邮局门口那盏小灯笼。",
+              "pose": "happy",
+              "id": "c02s02l04",
+              "audio": "audio/lines_v2/c02s02l04.wav",
+              "start": 347.386401,
+              "duration": 4.328854,
+              "gap": 0.2,
+              "end": 351.71525499999996
+            },
+            {
+              "speaker": "narrator",
+              "text": "阿兜说着打了个喷嚏，小满把围巾往他那边拉了拉，阿栗笑得尾巴直晃。",
+              "pose": "happy",
+              "id": "c02s02l05",
+              "audio": "audio/lines_v2/c02s02l05.wav",
+              "start": 351.915255,
+              "duration": 5.648104,
+              "gap": 0.24,
+              "end": 357.563359
+            },
+            {
+              "speaker": "ali",
+              "text": "你们要去灯塔的话，前面的路牌被昨夜的风转了方向，可不能照着它走。",
+              "pose": "think",
+              "id": "c02s02l06",
+              "audio": "audio/lines_v2/c02s02l06.wav",
+              "start": 357.803359,
+              "duration": 5.436188,
+              "gap": 0.2,
+              "end": 363.239547
+            },
+            {
+              "speaker": "adou",
+              "text": "难怪我觉得地图上的小路和坡下的路对不上，原来它也会迷路。",
+              "pose": "sad",
+              "id": "c02s02l07",
+              "audio": "audio/lines_v2/c02s02l07.wav",
+              "start": 363.439547,
+              "duration": 5.0685,
+              "gap": 0.2,
+              "end": 368.50804700000003
+            },
+            {
+              "speaker": "ali",
+              "text": "我带你们去看正确的标记，森林里的橡果记号是我去年一个个刻下的。",
+              "pose": "stand",
+              "id": "c02s02l08",
+              "audio": "audio/lines_v2/c02s02l08.wav",
+              "start": 368.708047,
+              "duration": 5.330417,
+              "gap": 0.2,
+              "end": 374.03846400000003
+            },
+            {
+              "speaker": "narrator",
+              "text": "三人来到坡边，阿栗把歪斜的路牌扶正，又用石块在根部加固。",
+              "pose": "work",
+              "id": "c02s02l09",
+              "audio": "audio/lines_v2/c02s02l09.wav",
+              "start": 374.238464,
+              "duration": 5.177542,
+              "gap": 0.24,
+              "end": 379.41600600000004
+            },
+            {
+              "speaker": "xiaoman",
+              "text": "这样风再大，它也不会随便转身了，我给你留一枚小垫片吧。",
+              "pose": "work",
+              "id": "c02s02l10",
+              "audio": "audio/lines_v2/c02s02l10.wav",
+              "start": 379.65600600000005,
+              "duration": 4.748333,
+              "gap": 0.2,
+              "end": 384.40433900000005
+            },
+            {
+              "speaker": "ali",
+              "text": "太好了，有了它，路牌至少能安稳地过完这个冬天。",
+              "pose": "happy",
+              "id": "c02s02l11",
+              "audio": "audio/lines_v2/c02s02l11.wav",
+              "start": 384.60433900000004,
+              "duration": 4.136854,
+              "gap": 0.2,
+              "end": 388.74119300000007
+            },
+            {
+              "speaker": "narrator",
+              "text": "阿栗从柜子里翻出一小包干果，硬塞进小满的口袋，又在车筐边绑了一束香草。",
+              "pose": "work",
+              "id": "c02s02l12",
+              "audio": "audio/lines_v2/c02s02l12.wav",
+              "start": 388.94119300000006,
+              "duration": 6.261708,
+              "gap": 0.24,
+              "end": 395.20290100000005
+            },
+            {
+              "speaker": "ali",
+              "text": "香草能驱赶小虫，也能让你们忘了爬坡的累，不过可不能把它当成零食。",
+              "pose": "happy",
+              "id": "c02s02l13",
+              "audio": "audio/lines_v2/c02s02l13.wav",
+              "start": 395.44290100000006,
+              "duration": 5.726375,
+              "gap": 0.2,
+              "end": 401.1692760000001
+            },
+            {
+              "speaker": "adou",
+              "text": "你帮我们认路，我们帮你修风车，今天这趟路一开始就很划算。",
+              "pose": "happy",
+              "id": "c02s02l14",
+              "audio": "audio/lines_v2/c02s02l14.wav",
+              "start": 401.36927600000007,
+              "duration": 4.962833,
+              "gap": 0.2,
+              "end": 406.33210900000006
+            }
+          ],
+          "duration": 77.04283300000009,
+          "end": 407.38210900000007
+        },
+        {
+          "index": 3,
+          "background": "forest",
+          "mood": "林边雾起，小灯照亮前路",
+          "start": 407.38210900000007,
+          "lines": [
+            {
+              "speaker": "narrator",
+              "text": "阿栗从屋里取出一盏橡果灯，灯罩是挖空的橡果壳，里面藏着一颗柔和的小光点。",
+              "pose": "work",
+              "id": "c02s03l01",
+              "audio": "audio/lines_v2/c02s03l01.wav",
+              "start": 408.03210900000005,
+              "duration": 6.626708,
+              "gap": 0.24,
+              "end": 414.65881700000006
+            },
+            {
+              "speaker": "ali",
+              "text": "这盏灯不怕雾，也不容易被风吹灭，你们带着它穿过森林吧。",
+              "pose": "stand",
+              "id": "c02s03l02",
+              "audio": "audio/lines_v2/c02s03l02.wav",
+              "start": 414.89881700000007,
+              "duration": 4.720063,
+              "gap": 0.2,
+              "end": 419.61888000000005
+            },
+            {
+              "speaker": "adou",
+              "text": "它只有我的拇指那么大，真的能照亮森林里的路吗？",
+              "pose": "think",
+              "id": "c02s03l03",
+              "audio": "audio/lines_v2/c02s03l03.wav",
+              "start": 419.8188800000001,
+              "duration": 3.878292,
+              "gap": 0.2,
+              "end": 423.6971720000001
+            },
+            {
+              "speaker": "ali",
+              "text": "照不远，却能照清脚下的三步，走路本来也不需要一次看见整条路。",
+              "pose": "happy",
+              "id": "c02s03l04",
+              "audio": "audio/lines_v2/c02s03l04.wav",
+              "start": 423.89717200000007,
+              "duration": 5.409042,
+              "gap": 0.2,
+              "end": 429.30621400000007
+            },
+            {
+              "speaker": "xiaoman",
+              "text": "这句话听起来像老海龟会说的，不过确实很实用。",
+              "pose": "happy",
+              "id": "c02s03l05",
+              "audio": "audio/lines_v2/c02s03l05.wav",
+              "start": 429.50621400000006,
+              "duration": 4.059146,
+              "gap": 0.2,
+              "end": 433.56536000000006
+            },
+            {
+              "speaker": "ali",
+              "text": "前面岔路多，看见刻着三道橡果纹的树就右转，别跟着最大的脚印走。",
+              "pose": "think",
+              "id": "c02s03l06",
+              "audio": "audio/lines_v2/c02s03l06.wav",
+              "start": 433.76536000000004,
+              "duration": 5.541979,
+              "gap": 0.2,
+              "end": 439.30733900000007
+            },
+            {
+              "speaker": "adou",
+              "text": "记住了，三道橡果纹，不跟大脚印，遇到水声就往高处走。",
+              "pose": "stand",
+              "id": "c02s03l07",
+              "audio": "audio/lines_v2/c02s03l07.wav",
+              "start": 439.50733900000006,
+              "duration": 4.906979,
+              "gap": 0.2,
+              "end": 444.41431800000004
+            },
+            {
+              "speaker": "narrator",
+              "text": "阿兜把信在邮包里又按了按，小满将橡果灯挂在自行车前面的小钩上。",
+              "pose": "work",
+              "id": "c02s03l08",
+              "audio": "audio/lines_v2/c02s03l08.wav",
+              "start": 444.6143180000001,
+              "duration": 5.676708,
+              "gap": 0.24,
+              "end": 450.2910260000001
+            },
+            {
+              "speaker": "ali",
+              "text": "我送你们到第一个岔口，雾起来以后，可别把自行车骑进树洞里。",
+              "pose": "happy",
+              "id": "c02s03l09",
+              "audio": "audio/lines_v2/c02s03l09.wav",
+              "start": 450.5310260000001,
+              "duration": 5.064542,
+              "gap": 0.2,
+              "end": 455.5955680000001
+            },
+            {
+              "speaker": "xiaoman",
+              "text": "放心，我的刹车刚修好，他要是走神，我会及时敲他的车后座。",
+              "pose": "happy",
+              "id": "c02s03l10",
+              "audio": "audio/lines_v2/c02s03l10.wav",
+              "start": 455.7955680000001,
+              "duration": 5.171333,
+              "gap": 0.2,
+              "end": 460.9669010000001
+            },
+            {
+              "speaker": "adou",
+              "text": "你们一个管灯，一个管敲后座，我这个车夫的位置还挺稳固。",
+              "pose": "ride",
+              "id": "c02s03l11",
+              "audio": "audio/lines_v2/c02s03l11.wav",
+              "start": 461.1669010000001,
+              "duration": 4.562063,
+              "gap": 0.2,
+              "end": 465.72896400000013
+            },
+            {
+              "speaker": "adou",
+              "text": "这盏灯像一颗会发光的橡果，挂在车把上，连叮当都显得精神了。",
+              "pose": "happy",
+              "id": "c02s03l12",
+              "audio": "audio/lines_v2/c02s03l12.wav",
+              "start": 465.9289640000001,
+              "duration": 5.307729,
+              "gap": 0.2,
+              "end": 471.2366930000001
+            },
+            {
+              "speaker": "xiaoman",
+              "text": "那你骑稳一点，别让它撞到车铃，两个小家伙可不能在路上吵架。",
+              "pose": "happy",
+              "id": "c02s03l13",
+              "audio": "audio/lines_v2/c02s03l13.wav",
+              "start": 471.4366930000001,
+              "duration": 5.171333,
+              "gap": 0.2,
+              "end": 476.6080260000001
+            },
+            {
+              "speaker": "narrator",
+              "text": "三人走进森林，白雾从树根间慢慢升起，风车的声音很快被留在了身后。",
+              "pose": "ride",
+              "id": "c02s03l14",
+              "audio": "audio/lines_v2/c02s03l14.wav",
+              "start": 476.8080260000001,
+              "duration": 6.098938,
+              "gap": 0.24,
+              "end": 482.9069640000001
+            }
+          ],
+          "duration": 76.61485500000003,
+          "end": 483.9969640000001
+        }
+      ],
+      "end": 483.9969640000001,
+      "duration": 235.9185020000001
+    },
+    {
+      "number": 3,
+      "title": "迷雾森林的铃声",
+      "start": 483.9969640000001,
+      "title_duration": 3.6,
+      "scenes": [
+        {
+          "index": 1,
+          "background": "forest",
+          "mood": "雾吞掉路标，方向变得模糊",
+          "start": 487.5969640000001,
+          "lines": [
+            {
+              "speaker": "narrator",
+              "text": "森林里的雾越来越浓，近处的树干像浮在牛奶里，远处的小路只剩淡淡的影子。",
+              "pose": "stand",
+              "id": "c03s01l01",
+              "audio": "audio/lines_v2/c03s01l01.wav",
+              "start": 488.2469640000001,
+              "duration": 6.204479,
+              "gap": 0.24,
+              "end": 494.4514430000001
+            },
+            {
+              "speaker": "adou",
+              "text": "刚才那棵树好像有三道纹，可我现在看每棵树都长得差不多。",
+              "pose": "think",
+              "id": "c03s01l02",
+              "audio": "audio/lines_v2/c03s01l02.wav",
+              "start": 494.6914430000001,
+              "duration": 5.174146,
+              "gap": 0.2,
+              "end": 499.8655890000001
+            },
+            {
+              "speaker": "ali",
+              "text": "别急，先停下来，雾里最容易把相似的树当成同一个路口。",
+              "pose": "stand",
+              "id": "c03s01l03",
+              "audio": "audio/lines_v2/c03s01l03.wav",
+              "start": 500.0655890000001,
+              "duration": 4.747208,
+              "gap": 0.2,
+              "end": 504.8127970000001
+            },
+            {
+              "speaker": "xiaoman",
+              "text": "我们的车轮一直沿着浅沟走，也许在第二个岔口拐早了。",
+              "pose": "think",
+              "id": "c03s01l04",
+              "audio": "audio/lines_v2/c03s01l04.wav",
+              "start": 505.0127970000001,
+              "duration": 4.40375,
+              "gap": 0.2,
+              "end": 509.4165470000001
+            },
+            {
+              "speaker": "narrator",
+              "text": "阿栗拨开一丛野草，露出树皮上的刻痕，那道纹路旁还缠着一截新断的树枝。",
+              "pose": "work",
+              "id": "c03s01l05",
+              "audio": "audio/lines_v2/c03s01l05.wav",
+              "start": 509.6165470000001,
+              "duration": 6.050604,
+              "gap": 0.24,
+              "end": 515.6671510000001
+            },
+            {
+              "speaker": "ali",
+              "text": "这是第一道标记，我们没有走错，是前面的路标被风刮下来了。",
+              "pose": "sad",
+              "id": "c03s01l06",
+              "audio": "audio/lines_v2/c03s01l06.wav",
+              "start": 515.9071510000001,
+              "duration": 4.931625,
+              "gap": 0.2,
+              "end": 520.8387760000002
+            },
+            {
+              "speaker": "adou",
+              "text": "都怪我刚才骑得太快，若能多看几眼树干，就不会错过它。",
+              "pose": "sad",
+              "id": "c03s01l07",
+              "audio": "audio/lines_v2/c03s01l07.wav",
+              "start": 521.0387760000001,
+              "duration": 4.723583,
+              "gap": 0.2,
+              "end": 525.7623590000001
+            },
+            {
+              "speaker": "xiaoman",
+              "text": "现在不是追着错误生气的时候，我们先把车停到树根旁，别堵住小路。",
+              "pose": "stand",
+              "id": "c03s01l08",
+              "audio": "audio/lines_v2/c03s01l08.wav",
+              "start": 525.9623590000001,
+              "duration": 5.437542,
+              "gap": 0.2,
+              "end": 531.3999010000001
+            },
+            {
+              "speaker": "narrator",
+              "text": "阿兜支好自行车，从邮包里取出铅笔和一小段细绳，递给阿栗。",
+              "pose": "work",
+              "id": "c03s01l09",
+              "audio": "audio/lines_v2/c03s01l09.wav",
+              "start": 531.5999010000002,
+              "duration": 5.254479,
+              "gap": 0.24,
+              "end": 536.8543800000001
+            },
+            {
+              "speaker": "ali",
+              "text": "我在这儿补一个箭头，你们把细绳系在经过的树枝上，这样就能原路退回。",
+              "pose": "work",
+              "id": "c03s01l10",
+              "audio": "audio/lines_v2/c03s01l10.wav",
+              "start": 537.0943800000001,
+              "duration": 5.487667,
+              "gap": 0.2,
+              "end": 542.5820470000001
+            },
+            {
+              "speaker": "adou",
+              "text": "这个办法好，就算雾把路藏起来，绳子也能把我们带回正确的地方。",
+              "pose": "happy",
+              "id": "c03s01l11",
+              "audio": "audio/lines_v2/c03s01l11.wav",
+              "start": 542.7820470000001,
+              "duration": 5.251875,
+              "gap": 0.2,
+              "end": 548.0339220000002
+            },
+            {
+              "speaker": "narrator",
+              "text": "阿兜把细绳系在路边的树枝上，又将邮包转到身前，不让树枝刮到它。",
+              "pose": "work",
+              "id": "c03s01l12",
+              "audio": "audio/lines_v2/c03s01l12.wav",
+              "start": 548.2339220000001,
+              "duration": 5.571146,
+              "gap": 0.24,
+              "end": 553.8050680000001
+            },
+            {
+              "speaker": "adou",
+              "text": "我跟在你们后面，车轮会顺着细绳走，谁也别想再把我们分开。",
+              "pose": "stand",
+              "id": "c03s01l13",
+              "audio": "audio/lines_v2/c03s01l13.wav",
+              "start": 554.0450680000001,
+              "duration": 5.040583,
+              "gap": 0.2,
+              "end": 559.0856510000001
+            },
+            {
+              "speaker": "xiaoman",
+              "text": "那我来收绳子，你负责看标记，阿栗负责决定往哪儿走。",
+              "pose": "work",
+              "id": "c03s01l14",
+              "audio": "audio/lines_v2/c03s01l14.wav",
+              "start": 559.2856510000001,
+              "duration": 4.5095,
+              "gap": 0.2,
+              "end": 563.7951510000001
+            }
+          ],
+          "duration": 77.24818700000009,
+          "end": 564.8451510000002
+        },
+        {
+          "index": 2,
+          "background": "forest",
+          "mood": "铃声与回应让大家重新靠拢",
+          "start": 564.8451510000002,
+          "lines": [
+            {
+              "speaker": "narrator",
+              "text": "他们沿着细绳慢慢前行，橡果灯在雾里洒出一圈暖黄的光，只照得清脚边的落叶。",
+              "pose": "stand",
+              "id": "c03s02l01",
+              "audio": "audio/lines_v2/c03s02l01.wav",
+              "start": 565.4951510000002,
+              "duration": 6.444208,
+              "gap": 0.24,
+              "end": 571.9393590000002
+            },
+            {
+              "speaker": "adou",
+              "text": "叮铃，叮铃，我按一下车铃，看看前面有没有空旷的地方。",
+              "pose": "work",
+              "id": "c03s02l02",
+              "audio": "audio/lines_v2/c03s02l02.wav",
+              "start": 572.1793590000002,
+              "duration": 4.773396,
+              "gap": 0.2,
+              "end": 576.9527550000003
+            },
+            {
+              "speaker": "narrator",
+              "text": "铃声穿过白雾，左边传来轻轻的回音，右边也有树叶滴水的声响。",
+              "pose": "stand",
+              "id": "c03s02l03",
+              "audio": "audio/lines_v2/c03s02l03.wav",
+              "start": 577.1527550000002,
+              "duration": 5.311708,
+              "gap": 0.24,
+              "end": 582.4644630000001
+            },
+            {
+              "speaker": "xiaoman",
+              "text": "别把回声当成有人答应，我们跟着绳子走，不要朝声音里乱撞。",
+              "pose": "think",
+              "id": "c03s02l04",
+              "audio": "audio/lines_v2/c03s02l04.wav",
+              "start": 582.7044630000001,
+              "duration": 4.987188,
+              "gap": 0.2,
+              "end": 587.6916510000001
+            },
+            {
+              "speaker": "ali",
+              "text": "前面那段路靠近山沟，铃声能提醒我们彼此的位置，却不能替我们看路。",
+              "pose": "stand",
+              "id": "c03s02l05",
+              "audio": "audio/lines_v2/c03s02l05.wav",
+              "start": 587.8916510000001,
+              "duration": 5.699229,
+              "gap": 0.2,
+              "end": 593.5908800000001
+            },
+            {
+              "speaker": "adou",
+              "text": "那我隔一会儿按一次，你们听见铃声就应一声，这样谁也不会走散。",
+              "pose": "happy",
+              "id": "c03s02l06",
+              "audio": "audio/lines_v2/c03s02l06.wav",
+              "start": 593.7908800000001,
+              "duration": 5.118292,
+              "gap": 0.2,
+              "end": 598.9091720000001
+            },
+            {
+              "speaker": "xiaoman",
+              "text": "这个安排不错，不过你别按得太起劲，否则森林里的鸟会以为来了一只奇怪的铁鸟。",
+              "pose": "happy",
+              "id": "c03s02l07",
+              "audio": "audio/lines_v2/c03s02l07.wav",
+              "start": 599.1091720000002,
+              "duration": 6.440313,
+              "gap": 0.2,
+              "end": 605.5494850000001
+            },
+            {
+              "speaker": "narrator",
+              "text": "阿兜忍住笑，轻轻按了两下铃，小满在前方回应，阿栗则找到了倒下的木牌。",
+              "pose": "work",
+              "id": "c03s02l08",
+              "audio": "audio/lines_v2/c03s02l08.wav",
+              "start": 605.7494850000002,
+              "duration": 6.261708,
+              "gap": 0.24,
+              "end": 612.0111930000002
+            },
+            {
+              "speaker": "ali",
+              "text": "木牌在这里，箭头被泥盖住了，正确的路其实在右边，我们刚才差点走直。",
+              "pose": "happy",
+              "id": "c03s02l09",
+              "audio": "audio/lines_v2/c03s02l09.wav",
+              "start": 612.2511930000002,
+              "duration": 6.043708,
+              "gap": 0.2,
+              "end": 618.2949010000002
+            },
+            {
+              "speaker": "xiaoman",
+              "text": "先把木牌靠在橡树上，再用石头压住底部，后面的人也能少绕圈子。",
+              "pose": "work",
+              "id": "c03s02l10",
+              "audio": "audio/lines_v2/c03s02l10.wav",
+              "start": 618.4949010000001,
+              "duration": 5.543292,
+              "gap": 0.2,
+              "end": 624.0381930000001
+            },
+            {
+              "speaker": "adou",
+              "text": "我在旁边画三道小纹，和阿栗的记号放在一起，雾再大也能认出来。",
+              "pose": "work",
+              "id": "c03s02l11",
+              "audio": "audio/lines_v2/c03s02l11.wav",
+              "start": 624.2381930000001,
+              "duration": 5.463208,
+              "gap": 0.2,
+              "end": 629.7014010000001
+            },
+            {
+              "speaker": "adou",
+              "text": "原来迷路不只是走错路，也是在提醒我们该停下来看看身边的记号。",
+              "pose": "happy",
+              "id": "c03s02l12",
+              "audio": "audio/lines_v2/c03s02l12.wav",
+              "start": 629.9014010000002,
+              "duration": 5.329625,
+              "gap": 0.2,
+              "end": 635.2310260000002
+            },
+            {
+              "speaker": "ali",
+              "text": "你这句话说得不错，不过现在先别研究道理，把脚下的路看清更要紧。",
+              "pose": "happy",
+              "id": "c03s02l13",
+              "audio": "audio/lines_v2/c03s02l13.wav",
+              "start": 635.4310260000002,
+              "duration": 5.541979,
+              "gap": 0.2,
+              "end": 640.9730050000002
+            },
+            {
+              "speaker": "narrator",
+              "text": "重新找到方向后，三人都松了一口气，细绳上的露珠沾湿了小满的手套。",
+              "pose": "happy",
+              "id": "c03s02l14",
+              "audio": "audio/lines_v2/c03s02l14.wav",
+              "start": 641.1730050000002,
+              "duration": 5.810875,
+              "gap": 0.24,
+              "end": 646.9838800000002
+            }
+          ],
+          "duration": 83.22872900000004,
+          "end": 648.0738800000003
+        },
+        {
+          "index": 3,
+          "background": "forest",
+          "mood": "走出浓雾，又听见涨水的消息",
+          "start": 648.0738800000003,
+          "lines": [
+            {
+              "speaker": "narrator",
+              "text": "又走了一刻钟，树影渐渐变稀，雾像拉开的幕布，露出森林出口的草地。",
+              "pose": "happy",
+              "id": "c03s03l01",
+              "audio": "audio/lines_v2/c03s03l01.wav",
+              "start": 648.7238800000002,
+              "duration": 5.733938,
+              "gap": 0.24,
+              "end": 654.4578180000002
+            },
+            {
+              "speaker": "ali",
+              "text": "从这里一直下坡就是雨谷，过了雨谷，便能看见潮汐港的屋顶。",
+              "pose": "stand",
+              "id": "c03s03l02",
+              "audio": "audio/lines_v2/c03s03l02.wav",
+              "start": 654.6978180000002,
+              "duration": 5.118854,
+              "gap": 0.2,
+              "end": 659.8166720000003
+            },
+            {
+              "speaker": "adou",
+              "text": "谢谢你送这么远，若没有你，我们大概还在和那几棵树互相瞪眼。",
+              "pose": "happy",
+              "id": "c03s03l03",
+              "audio": "audio/lines_v2/c03s03l03.wav",
+              "start": 660.0166720000002,
+              "duration": 5.146229,
+              "gap": 0.2,
+              "end": 665.1629010000001
+            },
+            {
+              "speaker": "ali",
+              "text": "你们也帮了我不少，橡果灯留给你们，回程时也许还能用。",
+              "pose": "happy",
+              "id": "c03s03l04",
+              "audio": "audio/lines_v2/c03s03l04.wav",
+              "start": 665.3629010000002,
+              "duration": 4.668604,
+              "gap": 0.2,
+              "end": 670.0315050000002
+            },
+            {
+              "speaker": "xiaoman",
+              "text": "那我们把剩下的细绳留给你，下次修路标时还能派上用场。",
+              "pose": "work",
+              "id": "c03s03l05",
+              "audio": "audio/lines_v2/c03s03l05.wav",
+              "start": 670.2315050000002,
+              "duration": 4.775708,
+              "gap": 0.2,
+              "end": 675.0072130000002
+            },
+            {
+              "speaker": "narrator",
+              "text": "阿栗收好绳子，指了指远处的山谷，那里传来比平时更响的水声。",
+              "pose": "sad",
+              "id": "c03s03l06",
+              "audio": "audio/lines_v2/c03s03l06.wav",
+              "start": 675.2072130000003,
+              "duration": 5.177542,
+              "gap": 0.24,
+              "end": 680.3847550000003
+            },
+            {
+              "speaker": "ali",
+              "text": "昨夜山里下了雨，雨谷的溪水可能涨高，你们到了岸边先看清楚再过去。",
+              "pose": "think",
+              "id": "c03s03l07",
+              "audio": "audio/lines_v2/c03s03l07.wav",
+              "start": 680.6247550000003,
+              "duration": 5.832146,
+              "gap": 0.2,
+              "end": 686.4569010000002
+            },
+            {
+              "speaker": "adou",
+              "text": "我会小心的，信在油布袋里，不会让它沾水。",
+              "pose": "stand",
+              "id": "c03s03l08",
+              "audio": "audio/lines_v2/c03s03l08.wav",
+              "start": 686.6569010000003,
+              "duration": 3.716792,
+              "gap": 0.2,
+              "end": 690.3736930000003
+            },
+            {
+              "speaker": "xiaoman",
+              "text": "也别只惦记信，你自己的安全同样要算进行程里。",
+              "pose": "sad",
+              "id": "c03s03l09",
+              "audio": "audio/lines_v2/c03s03l09.wav",
+              "start": 690.5736930000003,
+              "duration": 3.98075,
+              "gap": 0.2,
+              "end": 694.5544430000002
+            },
+            {
+              "speaker": "adou",
+              "text": "知道啦，我会把我们两个都完整地带到灯塔，一个羽毛也不少。",
+              "pose": "happy",
+              "id": "c03s03l10",
+              "audio": "audio/lines_v2/c03s03l10.wav",
+              "start": 694.7544430000003,
+              "duration": 4.82925,
+              "gap": 0.2,
+              "end": 699.5836930000003
+            },
+            {
+              "speaker": "narrator",
+              "text": "阿栗挥挥手，转身沿小路回风车坡，橡果灯的光点在阿兜车前轻轻晃动。",
+              "pose": "stand",
+              "id": "c03s03l11",
+              "audio": "audio/lines_v2/c03s03l11.wav",
+              "start": 699.7836930000003,
+              "duration": 6.184771,
+              "gap": 0.24,
+              "end": 705.9684640000003
+            },
+            {
+              "speaker": "xiaoman",
+              "text": "到了雨谷先别逞强，我们把车停在高处，看清水面再决定怎么过。",
+              "pose": "think",
+              "id": "c03s03l12",
+              "audio": "audio/lines_v2/c03s03l12.wav",
+              "start": 706.2084640000003,
+              "duration": 5.277104,
+              "gap": 0.2,
+              "end": 711.4855680000003
+            },
+            {
+              "speaker": "adou",
+              "text": "我把橡果灯挂低一些，也许它能照清水边的石头，不让我踩进泥里。",
+              "pose": "stand",
+              "id": "c03s03l13",
+              "audio": "audio/lines_v2/c03s03l13.wav",
+              "start": 711.6855680000003,
+              "duration": 5.329625,
+              "gap": 0.2,
+              "end": 717.0151930000003
+            },
+            {
+              "speaker": "narrator",
+              "text": "阿兜和小满骑上自行车，向雨谷出发，前方的水声一阵紧似一阵。",
+              "pose": "ride",
+              "id": "c03s03l14",
+              "audio": "audio/lines_v2/c03s03l14.wav",
+              "start": 717.2151930000003,
+              "duration": 5.436979,
+              "gap": 0.24,
+              "end": 722.6521720000003
+            }
+          ],
+          "duration": 75.66829200000006,
+          "end": 723.7421720000003
+        }
+      ],
+      "end": 723.7421720000003,
+      "duration": 239.74520800000022
+    },
+    {
+      "number": 4,
+      "title": "雨谷里的踏石",
+      "start": 723.7421720000003,
+      "title_duration": 3.6,
+      "scenes": [
+        {
+          "index": 1,
+          "background": "rainvalley",
+          "mood": "溪水上涨，去路被拦住",
+          "start": 727.3421720000003,
+          "lines": [
+            {
+              "speaker": "narrator",
+              "text": "雨谷里的雨水沿着岩壁流下，原来的踏石只剩几个圆圆的顶，溪水在它们之间急冲冲地跑。",
+              "pose": "sad",
+              "id": "c04s01l01",
+              "audio": "audio/lines_v2/c04s01l01.wav",
+              "start": 727.9921720000003,
+              "duration": 7.057813,
+              "gap": 0.24,
+              "end": 735.0499850000003
+            },
+            {
+              "speaker": "adou",
+              "text": "昨天还能跳过去的石头，今天怎么全躲到水下面去了。",
+              "pose": "sad",
+              "id": "c04s01l02",
+              "audio": "audio/lines_v2/c04s01l02.wav",
+              "start": 735.2899850000003,
+              "duration": 4.195271,
+              "gap": 0.2,
+              "end": 739.4852560000004
+            },
+            {
+              "speaker": "xiaoman",
+              "text": "别靠近边缘，泥土被泡软了，踩上去很容易滑进水里。",
+              "pose": "think",
+              "id": "c04s01l03",
+              "audio": "audio/lines_v2/c04s01l03.wav",
+              "start": 739.6852560000003,
+              "duration": 4.642604,
+              "gap": 0.2,
+              "end": 744.3278600000003
+            },
+            {
+              "speaker": "narrator",
+              "text": "阿兜停下自行车，望着翻起白浪的水面，不自觉地往后退了半步。",
+              "pose": "scared",
+              "id": "c04s01l04",
+              "audio": "audio/lines_v2/c04s01l04.wav",
+              "start": 744.5278600000004,
+              "duration": 5.120313,
+              "gap": 0.24,
+              "end": 749.6481730000004
+            },
+            {
+              "speaker": "adou",
+              "text": "这水看起来比深潭还深，我的脚一旦踩空，大概会被冲到下游去。",
+              "pose": "scared",
+              "id": "c04s01l05",
+              "audio": "audio/lines_v2/c04s01l05.wav",
+              "start": 749.8881730000004,
+              "duration": 5.357542,
+              "gap": 0.2,
+              "end": 755.2457150000004
+            },
+            {
+              "speaker": "xiaoman",
+              "text": "我们不游泳，也不跳石头，先找个稳当的地方看看有没有别的办法。",
+              "pose": "stand",
+              "id": "c04s01l06",
+              "audio": "audio/lines_v2/c04s01l06.wav",
+              "start": 755.4457150000004,
+              "duration": 5.304438,
+              "gap": 0.2,
+              "end": 760.7501530000004
+            },
+            {
+              "speaker": "narrator",
+              "text": "两人把车推到高处的旧雨棚下，小满捡起一根长树枝，试着测量岸边的水深。",
+              "pose": "work",
+              "id": "c04s01l07",
+              "audio": "audio/lines_v2/c04s01l07.wav",
+              "start": 760.9501530000005,
+              "duration": 6.079208,
+              "gap": 0.24,
+              "end": 767.0293610000004
+            },
+            {
+              "speaker": "xiaoman",
+              "text": "靠岸这里只到小腿，中间最急的地方有一道旧石坎，可以借它拦住绳子。",
+              "pose": "think",
+              "id": "c04s01l08",
+              "audio": "audio/lines_v2/c04s01l08.wav",
+              "start": 767.2693610000005,
+              "duration": 5.700083,
+              "gap": 0.2,
+              "end": 772.9694440000004
+            },
+            {
+              "speaker": "adou",
+              "text": "要不我们绕路吧，哪怕多走两个山头，也比从水里过去强。",
+              "pose": "sad",
+              "id": "c04s01l09",
+              "audio": "audio/lines_v2/c04s01l09.wav",
+              "start": 773.1694440000005,
+              "duration": 4.857167,
+              "gap": 0.2,
+              "end": 778.0266110000005
+            },
+            {
+              "speaker": "xiaoman",
+              "text": "绕路会多花半天，而且前面的山路也可能塌方，我们先把情况看完整。",
+              "pose": "stand",
+              "id": "c04s01l10",
+              "audio": "audio/lines_v2/c04s01l10.wav",
+              "start": 778.2266110000005,
+              "duration": 5.566979,
+              "gap": 0.2,
+              "end": 783.7935900000004
+            },
+            {
+              "speaker": "narrator",
+              "text": "阿兜摸了摸邮包，里面的信硬硬的还在，他慢慢吐出一口气。",
+              "pose": "think",
+              "id": "c04s01l11",
+              "audio": "audio/lines_v2/c04s01l11.wav",
+              "start": 783.9935900000005,
+              "duration": 4.698104,
+              "gap": 0.24,
+              "end": 788.6916940000004
+            },
+            {
+              "speaker": "narrator",
+              "text": "小满没有笑他，只把长树枝横在水面上，让他看清石坎和水流的方向。",
+              "pose": "work",
+              "id": "c04s01l12",
+              "audio": "audio/lines_v2/c04s01l12.wav",
+              "start": 788.9316940000004,
+              "duration": 5.839479,
+              "gap": 0.24,
+              "end": 794.7711730000004
+            },
+            {
+              "speaker": "xiaoman",
+              "text": "你可以害怕，但不用一个人撑着，等会儿每一步都先告诉我。",
+              "pose": "happy",
+              "id": "c04s01l13",
+              "audio": "audio/lines_v2/c04s01l13.wav",
+              "start": 795.0111730000004,
+              "duration": 4.536854,
+              "gap": 0.2,
+              "end": 799.5480270000004
+            },
+            {
+              "speaker": "adou",
+              "text": "那你教我怎么做，我不往深水看，只看下一步该踩哪里。",
+              "pose": "sad",
+              "id": "c04s01l14",
+              "audio": "audio/lines_v2/c04s01l14.wav",
+              "start": 799.7480270000004,
+              "duration": 4.540188,
+              "gap": 0.2,
+              "end": 804.2882150000004
+            }
+          ],
+          "duration": 77.9960430000001,
+          "end": 805.3382150000004
+        },
+        {
+          "index": 2,
+          "background": "rainvalley",
+          "mood": "绳索、踏石与彼此的信任",
+          "start": 805.3382150000004,
+          "lines": [
+            {
+              "speaker": "xiaoman",
+              "text": "先把绳子系在这棵粗树上，再绕过石坎，这样即使脚滑，也有东西拉住你。",
+              "pose": "work",
+              "id": "c04s02l01",
+              "audio": "audio/lines_v2/c04s02l01.wav",
+              "start": 805.9882150000004,
+              "duration": 6.099396,
+              "gap": 0.2,
+              "end": 812.0876110000004
+            },
+            {
+              "speaker": "narrator",
+              "text": "小满把绳结拉了又拉，又将另一头系在阿兜腰间，留出能站稳的长度。",
+              "pose": "work",
+              "id": "c04s02l02",
+              "audio": "audio/lines_v2/c04s02l02.wav",
+              "start": 812.2876110000004,
+              "duration": 5.705313,
+              "gap": 0.24,
+              "end": 817.9929240000005
+            },
+            {
+              "speaker": "adou",
+              "text": "这个结会不会突然松开？我现在可没有勇气在水中间研究它。",
+              "pose": "scared",
+              "id": "c04s02l03",
+              "audio": "audio/lines_v2/c04s02l03.wav",
+              "start": 818.2329240000005,
+              "duration": 5.040583,
+              "gap": 0.2,
+              "end": 823.2735070000004
+            },
+            {
+              "speaker": "xiaoman",
+              "text": "这是双环结，我教过你，来，你再亲手拽三下试试。",
+              "pose": "work",
+              "id": "c04s02l04",
+              "audio": "audio/lines_v2/c04s02l04.wav",
+              "start": 823.4735070000005,
+              "duration": 4.482146,
+              "gap": 0.2,
+              "end": 827.9556530000004
+            },
+            {
+              "speaker": "narrator",
+              "text": "阿兜用力拽了三下，绳结纹丝不动，他把邮包转到胸前，用披风似的外套护住。",
+              "pose": "work",
+              "id": "c04s02l05",
+              "audio": "audio/lines_v2/c04s02l05.wav",
+              "start": 828.1556530000005,
+              "duration": 6.36725,
+              "gap": 0.24,
+              "end": 834.5229030000005
+            },
+            {
+              "speaker": "xiaoman",
+              "text": "我先走到中间那块石头上，你跟着我的脚印，每次只迈一小步。",
+              "pose": "stand",
+              "id": "c04s02l06",
+              "audio": "audio/lines_v2/c04s02l06.wav",
+              "start": 834.7629030000005,
+              "duration": 4.987188,
+              "gap": 0.2,
+              "end": 839.7500910000005
+            },
+            {
+              "speaker": "narrator",
+              "text": "小满稳稳跳过两处浅水，把绳子绕过石坎，向阿兜点头示意。",
+              "pose": "stand",
+              "id": "c04s02l07",
+              "audio": "audio/lines_v2/c04s02l07.wav",
+              "start": 839.9500910000005,
+              "duration": 5.331438,
+              "gap": 0.24,
+              "end": 845.2815290000005
+            },
+            {
+              "speaker": "xiaoman",
+              "text": "左边那块石头是平的，先踩它，别踩长青苔的地方。",
+              "pose": "work",
+              "id": "c04s02l08",
+              "audio": "audio/lines_v2/c04s02l08.wav",
+              "start": 845.5215290000006,
+              "duration": 4.325354,
+              "gap": 0.2,
+              "end": 849.8468830000005
+            },
+            {
+              "speaker": "adou",
+              "text": "左边那块是平石头，先踩它，不踩青苔，我记住了。",
+              "pose": "scared",
+              "id": "c04s02l09",
+              "audio": "audio/lines_v2/c04s02l09.wav",
+              "start": 850.0468830000005,
+              "duration": 4.406604,
+              "gap": 0.2,
+              "end": 854.4534870000006
+            },
+            {
+              "speaker": "narrator",
+              "text": "阿兜盯着小满指的石头，慢慢迈出第一步，溪水在脚边打转，他却没有低头看。",
+              "pose": "work",
+              "id": "c04s02l10",
+              "audio": "audio/lines_v2/c04s02l10.wav",
+              "start": 854.6534870000005,
+              "duration": 6.261708,
+              "gap": 0.24,
+              "end": 860.9151950000005
+            },
+            {
+              "speaker": "narrator",
+              "text": "他一步一步移动，橙黄色的大嘴抿得紧紧的，青绿围巾被风吹得贴在肩上。",
+              "pose": "work",
+              "id": "c04s02l11",
+              "audio": "audio/lines_v2/c04s02l11.wav",
+              "start": 861.1551950000005,
+              "duration": 5.916438,
+              "gap": 0.24,
+              "end": 867.0716330000005
+            },
+            {
+              "speaker": "xiaoman",
+              "text": "做得很好，最后一步稍微高一点，我就在这里伸手等你。",
+              "pose": "happy",
+              "id": "c04s02l12",
+              "audio": "audio/lines_v2/c04s02l12.wav",
+              "start": 867.3116330000005,
+              "duration": 4.458458,
+              "gap": 0.2,
+              "end": 871.7700910000004
+            },
+            {
+              "speaker": "narrator",
+              "text": "阿兜按他说的抬起脚，鞋底离开湿滑的青苔，稳稳落在干燥的草地上。",
+              "pose": "work",
+              "id": "c04s02l13",
+              "audio": "audio/lines_v2/c04s02l13.wav",
+              "start": 871.9700910000005,
+              "duration": 5.628375,
+              "gap": 0.24,
+              "end": 877.5984660000005
+            },
+            {
+              "speaker": "adou",
+              "text": "我的心跳得很快，不过它没有替我决定往回走。",
+              "pose": "happy",
+              "id": "c04s02l14",
+              "audio": "audio/lines_v2/c04s02l14.wav",
+              "start": 877.8384660000005,
+              "duration": 3.983958,
+              "gap": 0.2,
+              "end": 881.8224240000005
+            }
+          ],
+          "duration": 77.53420900000003,
+          "end": 882.8724240000005
+        },
+        {
+          "index": 3,
+          "background": "rainvalley",
+          "mood": "过溪后的温暖谈心",
+          "start": 882.8724240000005,
+          "lines": [
+            {
+              "speaker": "narrator",
+              "text": "阿兜终于踏上对岸的草地，腿还有点发抖，邮包里的信却连一角也没有湿。",
+              "pose": "happy",
+              "id": "c04s03l01",
+              "audio": "audio/lines_v2/c04s03l01.wav",
+              "start": 883.5224240000005,
+              "duration": 5.945042,
+              "gap": 0.24,
+              "end": 889.4674660000004
+            },
+            {
+              "speaker": "adou",
+              "text": "我过来了，我真的过来了，刚才那段路好像比一整座山坡还长。",
+              "pose": "happy",
+              "id": "c04s03l02",
+              "audio": "audio/lines_v2/c04s03l02.wav",
+              "start": 889.7074660000004,
+              "duration": 5.040583,
+              "gap": 0.2,
+              "end": 894.7480490000004
+            },
+            {
+              "speaker": "xiaoman",
+              "text": "你当然过来了，不过先别庆祝，帮我把自行车和工具包拉过来。",
+              "pose": "happy",
+              "id": "c04s03l03",
+              "audio": "audio/lines_v2/c04s03l03.wav",
+              "start": 894.9480490000004,
+              "duration": 5.116646,
+              "gap": 0.2,
+              "end": 900.0646950000004
+            },
+            {
+              "speaker": "narrator",
+              "text": "两人用绳子把工具包先送过溪，又合力将自行车推到浅水处，慢慢拉上岸。",
+              "pose": "work",
+              "id": "c04s03l04",
+              "audio": "audio/lines_v2/c04s03l04.wav",
+              "start": 900.2646950000004,
+              "duration": 6.338646,
+              "gap": 0.24,
+              "end": 906.6033410000005
+            },
+            {
+              "speaker": "narrator",
+              "text": "两人在对岸的岩石后换干袜子，小满从怀里掏出一个小包，里面是两块压碎的坚果饼。",
+              "pose": "happy",
+              "id": "c04s03l05",
+              "audio": "audio/lines_v2/c04s03l05.wav",
+              "start": 906.8433410000005,
+              "duration": 6.95225,
+              "gap": 0.24,
+              "end": 913.7955910000005
+            },
+            {
+              "speaker": "xiaoman",
+              "text": "只剩这些了，碎是碎了点，味道还在，分给你大的那块。",
+              "pose": "happy",
+              "id": "c04s03l06",
+              "audio": "audio/lines_v2/c04s03l06.wav",
+              "start": 914.0355910000004,
+              "duration": 4.40375,
+              "gap": 0.2,
+              "end": 918.4393410000004
+            },
+            {
+              "speaker": "adou",
+              "text": "你刚才为什么不催我？我还以为你会说，勇敢的鹈鹕什么都不怕。",
+              "pose": "think",
+              "id": "c04s03l07",
+              "audio": "audio/lines_v2/c04s03l07.wav",
+              "start": 918.6393410000004,
+              "duration": 5.146229,
+              "gap": 0.2,
+              "end": 923.7855700000003
+            },
+            {
+              "speaker": "xiaoman",
+              "text": "勇敢又不是什么都不怕，你怕水，还是把该做的事做完了，这就够了。",
+              "pose": "happy",
+              "id": "c04s03l08",
+              "audio": "audio/lines_v2/c04s03l08.wav",
+              "start": 923.9855700000004,
+              "duration": 5.331813,
+              "gap": 0.2,
+              "end": 929.3173830000004
+            },
+            {
+              "speaker": "adou",
+              "text": "我刚才一直在想信，想着陶爷爷拆信时的样子，就没那么慌了。",
+              "pose": "sad",
+              "id": "c04s03l09",
+              "audio": "audio/lines_v2/c04s03l09.wav",
+              "start": 929.5173830000005,
+              "duration": 4.934917,
+              "gap": 0.2,
+              "end": 934.4523000000005
+            },
+            {
+              "speaker": "xiaoman",
+              "text": "也可以想我，我站在石头上又不会跑，顶多被你的样子逗笑。",
+              "pose": "happy",
+              "id": "c04s03l10",
+              "audio": "audio/lines_v2/c04s03l10.wav",
+              "start": 934.6523000000004,
+              "duration": 4.775708,
+              "gap": 0.2,
+              "end": 939.4280080000004
+            },
+            {
+              "speaker": "narrator",
+              "text": "阿兜愣了一下，也笑出声来，雨声落在棚顶，像有人在上面轻轻敲鼓。",
+              "pose": "happy",
+              "id": "c04s03l11",
+              "audio": "audio/lines_v2/c04s03l11.wav",
+              "start": 939.6280080000005,
+              "duration": 5.753646,
+              "gap": 0.24,
+              "end": 945.3816540000005
+            },
+            {
+              "speaker": "adou",
+              "text": "我的袜子还能拧出水，不过坚果饼好像给了我一点新的力气。",
+              "pose": "happy",
+              "id": "c04s03l12",
+              "audio": "audio/lines_v2/c04s03l12.wav",
+              "start": 945.6216540000005,
+              "duration": 4.934917,
+              "gap": 0.2,
+              "end": 950.5565710000005
+            },
+            {
+              "speaker": "xiaoman",
+              "text": "那就把湿袜子换下来，别捂着，到了港口再把它们晾在船边。",
+              "pose": "work",
+              "id": "c04s03l13",
+              "audio": "audio/lines_v2/c04s03l13.wav",
+              "start": 950.7565710000005,
+              "duration": 4.987188,
+              "gap": 0.2,
+              "end": 955.7437590000004
+            },
+            {
+              "speaker": "narrator",
+              "text": "云缝里透出一点亮光，两人收好东西，推着车向潮汐港走去。",
+              "pose": "stand",
+              "id": "c04s03l14",
+              "audio": "audio/lines_v2/c04s03l14.wav",
+              "start": 955.9437590000005,
+              "duration": 5.043375,
+              "gap": 0.24,
+              "end": 960.9871340000004
+            }
+          ],
+          "duration": 79.20470999999998,
+          "end": 962.0771340000005
+        }
+      ],
+      "end": 962.0771340000005,
+      "duration": 238.33496200000013
+    },
+    {
+      "number": 5,
+      "title": "潮汐港的旧小船",
+      "start": 962.0771340000005,
+      "title_duration": 3.6,
+      "scenes": [
+        {
+          "index": 1,
+          "background": "harbor",
+          "mood": "港口退潮，海路挡住自行车",
+          "start": 965.6771340000005,
+          "lines": [
+            {
+              "speaker": "narrator",
+              "text": "傍晚前，他们到达潮汐港，渔船沿着石堤排开，海风把咸咸的味道送进鼻子里。",
+              "pose": "stand",
+              "id": "c05s01l01",
+              "audio": "audio/lines_v2/c05s01l01.wav",
+              "start": 966.3271340000005,
+              "duration": 6.472813,
+              "gap": 0.24,
+              "end": 972.7999470000004
+            },
+            {
+              "speaker": "adou",
+              "text": "从这里能看见灯塔，可中间隔着一大片海，自行车总不能长出翅膀吧。",
+              "pose": "sad",
+              "id": "c05s01l02",
+              "audio": "audio/lines_v2/c05s01l02.wav",
+              "start": 973.0399470000004,
+              "duration": 5.702438,
+              "gap": 0.2,
+              "end": 978.7423850000005
+            },
+            {
+              "speaker": "xiaoman",
+              "text": "就算它真长出翅膀，你也得先学会握稳车把，别总想着抄近路。",
+              "pose": "happy",
+              "id": "c05s01l03",
+              "audio": "audio/lines_v2/c05s01l03.wav",
+              "start": 978.9423850000004,
+              "duration": 5.171333,
+              "gap": 0.2,
+              "end": 984.1137180000004
+            },
+            {
+              "speaker": "narrator",
+              "text": "港口的渡船因为风浪停了，木桩上拴着一只旧邮船，船身刷着褪色的蓝漆。",
+              "pose": "stand",
+              "id": "c05s01l04",
+              "audio": "audio/lines_v2/c05s01l04.wav",
+              "start": 984.3137180000004,
+              "duration": 6.050604,
+              "gap": 0.24,
+              "end": 990.3643220000005
+            },
+            {
+              "speaker": "adou",
+              "text": "船舱里有邮局的标记，也许是以前送信用的应急小船。",
+              "pose": "happy",
+              "id": "c05s01l05",
+              "audio": "audio/lines_v2/c05s01l05.wav",
+              "start": 990.6043220000005,
+              "duration": 4.59,
+              "gap": 0.2,
+              "end": 995.1943220000005
+            },
+            {
+              "speaker": "xiaoman",
+              "text": "先别急着跳上去，船底有一小层水，木塞也松了，得把它修好。",
+              "pose": "think",
+              "id": "c05s01l06",
+              "audio": "audio/lines_v2/c05s01l06.wav",
+              "start": 995.3943220000004,
+              "duration": 5.355479,
+              "gap": 0.2,
+              "end": 1000.7498010000004
+            },
+            {
+              "speaker": "narrator",
+              "text": "小满跳上船，用海绵舀水，阿兜在码头上找到一小盒修补用的木片和油灰。",
+              "pose": "work",
+              "id": "c05s01l07",
+              "audio": "audio/lines_v2/c05s01l07.wav",
+              "start": 1000.9498010000004,
+              "duration": 6.395875,
+              "gap": 0.24,
+              "end": 1007.3456760000005
+            },
+            {
+              "speaker": "adou",
+              "text": "这些东西居然都在，就像知道我们今天会来一样。",
+              "pose": "happy",
+              "id": "c05s01l08",
+              "audio": "audio/lines_v2/c05s01l08.wav",
+              "start": 1007.5856760000005,
+              "duration": 3.822458,
+              "gap": 0.2,
+              "end": 1011.4081340000005
+            },
+            {
+              "speaker": "xiaoman",
+              "text": "是白鹭站长细心，她把应急工具放在每个邮路站点，没想到真派上了用场。",
+              "pose": "happy",
+              "id": "c05s01l09",
+              "audio": "audio/lines_v2/c05s01l09.wav",
+              "start": 1011.6081340000005,
+              "duration": 6.228813,
+              "gap": 0.2,
+              "end": 1017.8369470000005
+            },
+            {
+              "speaker": "narrator",
+              "text": "小满拧紧木塞，在裂缝处涂好油灰，又把两支木桨摆到船桨架上。",
+              "pose": "work",
+              "id": "c05s01l10",
+              "audio": "audio/lines_v2/c05s01l10.wav",
+              "start": 1018.0369470000005,
+              "duration": 5.542542,
+              "gap": 0.24,
+              "end": 1023.5794890000005
+            },
+            {
+              "speaker": "adou",
+              "text": "修船你负责，划船能不能也交给你？我可以坐在船头帮你看方向。",
+              "pose": "sad",
+              "id": "c05s01l11",
+              "audio": "audio/lines_v2/c05s01l11.wav",
+              "start": 1023.8194890000005,
+              "duration": 5.519063,
+              "gap": 0.2,
+              "end": 1029.3385520000006
+            },
+            {
+              "speaker": "xiaoman",
+              "text": "可以是可以，不过回来时若我累了，你总得学会把船划回岸边。",
+              "pose": "stand",
+              "id": "c05s01l12",
+              "audio": "audio/lines_v2/c05s01l12.wav",
+              "start": 1029.5385520000004,
+              "duration": 5.171333,
+              "gap": 0.2,
+              "end": 1034.7098850000004
+            },
+            {
+              "speaker": "narrator",
+              "text": "阿兜把自行车推到高处锁好，又给叮当盖上一块旧防水布，才放心地走向小船。",
+              "pose": "work",
+              "id": "c05s01l13",
+              "audio": "audio/lines_v2/c05s01l13.wav",
+              "start": 1034.9098850000005,
+              "duration": 6.472813,
+              "gap": 0.24,
+              "end": 1041.3826980000006
+            },
+            {
+              "speaker": "adou",
+              "text": "叮当，你在这里等我们，可别让海风把你的车铃也借走。",
+              "pose": "happy",
+              "id": "c05s01l14",
+              "audio": "audio/lines_v2/c05s01l14.wav",
+              "start": 1041.6226980000006,
+              "duration": 4.456417,
+              "gap": 0.2,
+              "end": 1046.0791150000007
+            }
+          ],
+          "duration": 81.45198099999993,
+          "end": 1047.1291150000004
+        },
+        {
+          "index": 2,
+          "background": "harbor",
+          "mood": "阿兜学习划桨，笑声惊起海鸟",
+          "start": 1047.1291150000004,
+          "lines": [
+            {
+              "speaker": "narrator",
+              "text": "小船离开石堤，小满先示范划桨，木桨入水、向后推、再轻轻提出，船便稳稳向前。",
+              "pose": "work",
+              "id": "c05s02l01",
+              "audio": "audio/lines_v2/c05s02l01.wav",
+              "start": 1047.7791150000005,
+              "duration": 7.422813,
+              "gap": 0.24,
+              "end": 1055.2019280000004
+            },
+            {
+              "speaker": "xiaoman",
+              "text": "动作不用大，背也别绷得像木板，跟着水的节奏，一下一下来。",
+              "pose": "happy",
+              "id": "c05s02l02",
+              "audio": "audio/lines_v2/c05s02l02.wav",
+              "start": 1055.4419280000004,
+              "duration": 4.799396,
+              "gap": 0.2,
+              "end": 1060.2413240000003
+            },
+            {
+              "speaker": "adou",
+              "text": "看起来和踩自行车差不多，只要左右配合，不让自己歪到水里。",
+              "pose": "think",
+              "id": "c05s02l03",
+              "audio": "audio/lines_v2/c05s02l03.wav",
+              "start": 1060.4413240000003,
+              "duration": 5.146229,
+              "gap": 0.2,
+              "end": 1065.5875530000003
+            },
+            {
+              "speaker": "narrator",
+              "text": "阿兜接过桨，刚划第一下，小船就原地转了半圈，船头重新朝向港口。",
+              "pose": "scared",
+              "id": "c05s02l04",
+              "audio": "audio/lines_v2/c05s02l04.wav",
+              "start": 1065.7875530000003,
+              "duration": 5.859208,
+              "gap": 0.24,
+              "end": 1071.6467610000004
+            },
+            {
+              "speaker": "adou",
+              "text": "它怎么自己掉头了？我明明两边都用了力气。",
+              "pose": "sad",
+              "id": "c05s02l05",
+              "audio": "audio/lines_v2/c05s02l05.wav",
+              "start": 1071.8867610000004,
+              "duration": 3.611125,
+              "gap": 0.2,
+              "end": 1075.4978860000003
+            },
+            {
+              "speaker": "xiaoman",
+              "text": "你左边用的力气能推动一扇门，右边却像在给海水挠痒，船当然会转弯。",
+              "pose": "happy",
+              "id": "c05s02l06",
+              "audio": "audio/lines_v2/c05s02l06.wav",
+              "start": 1075.6978860000004,
+              "duration": 5.993646,
+              "gap": 0.2,
+              "end": 1081.6915320000003
+            },
+            {
+              "speaker": "narrator",
+              "text": "阿兜调整呼吸，把力气放匀，小船终于歪歪扭扭地向前滑去。",
+              "pose": "work",
+              "id": "c05s02l07",
+              "audio": "audio/lines_v2/c05s02l07.wav",
+              "start": 1081.8915320000003,
+              "duration": 5.177542,
+              "gap": 0.24,
+              "end": 1087.0690740000002
+            },
+            {
+              "speaker": "adou",
+              "text": "往前走了，这次真的往前走了，灯塔好像也没有刚才那么远。",
+              "pose": "happy",
+              "id": "c05s02l08",
+              "audio": "audio/lines_v2/c05s02l08.wav",
+              "start": 1087.3090740000002,
+              "duration": 4.885083,
+              "gap": 0.2,
+              "end": 1092.1941570000001
+            },
+            {
+              "speaker": "xiaoman",
+              "text": "别光顾着高兴，前面有一道小浪，把船头稍微对准它，不要横着接。",
+              "pose": "think",
+              "id": "c05s02l09",
+              "audio": "audio/lines_v2/c05s02l09.wav",
+              "start": 1092.3941570000002,
+              "duration": 5.437542,
+              "gap": 0.2,
+              "end": 1097.831699
+            },
+            {
+              "speaker": "narrator",
+              "text": "阿兜照着做，小船轻轻跃上浪背，又落回水面，几滴海水溅到他的尖嘴上。",
+              "pose": "scared",
+              "id": "c05s02l10",
+              "audio": "audio/lines_v2/c05s02l10.wav",
+              "start": 1098.0316990000001,
+              "duration": 6.098938,
+              "gap": 0.24,
+              "end": 1104.1306370000002
+            },
+            {
+              "speaker": "adou",
+              "text": "海水是咸的，连我的围巾都偷偷尝了一口。",
+              "pose": "happy",
+              "id": "c05s02l11",
+              "audio": "audio/lines_v2/c05s02l11.wav",
+              "start": 1104.3706370000002,
+              "duration": 3.533396,
+              "gap": 0.2,
+              "end": 1107.9040330000003
+            },
+            {
+              "speaker": "narrator",
+              "text": "一只小渔船从旁边经过，船夫向他们挥手，阿兜也抬起船桨回应，差点把桨掉进水里。",
+              "pose": "happy",
+              "id": "c05s02l12",
+              "audio": "audio/lines_v2/c05s02l12.wav",
+              "start": 1108.1040330000003,
+              "duration": 7.268917,
+              "gap": 0.24,
+              "end": 1115.3729500000004
+            },
+            {
+              "speaker": "xiaoman",
+              "text": "挥手就挥手，别把船桨当成帽子，我们还得靠它去灯塔呢。",
+              "pose": "happy",
+              "id": "c05s02l13",
+              "audio": "audio/lines_v2/c05s02l13.wav",
+              "start": 1115.6129500000004,
+              "duration": 4.881458,
+              "gap": 0.2,
+              "end": 1120.4944080000005
+            },
+            {
+              "speaker": "xiaoman",
+              "text": "那你划慢一点，让围巾少尝几口，我们还要留着干衣服去见陶爷爷。",
+              "pose": "happy",
+              "id": "c05s02l14",
+              "audio": "audio/lines_v2/c05s02l14.wav",
+              "start": 1120.6944080000005,
+              "duration": 5.331813,
+              "gap": 0.2,
+              "end": 1126.0262210000005
+            }
+          ],
+          "duration": 79.94710600000008,
+          "end": 1127.0762210000005
+        },
+        {
+          "index": 3,
+          "background": "lighthouse",
+          "mood": "暮色中的灯塔没有亮光",
+          "start": 1127.0762210000005,
+          "lines": [
+            {
+              "speaker": "narrator",
+              "text": "太阳落到海平线后面，小船绕过一片礁石，灯塔的石墙在暮色里越来越高。",
+              "pose": "stand",
+              "id": "c05s03l01",
+              "audio": "audio/lines_v2/c05s03l01.wav",
+              "start": 1127.7262210000006,
+              "duration": 6.261708,
+              "gap": 0.24,
+              "end": 1133.9879290000006
+            },
+            {
+              "speaker": "adou",
+              "text": "陶爷爷应该就在上面吧，我已经看见窗边的蓝光了。",
+              "pose": "happy",
+              "id": "c05s03l02",
+              "audio": "audio/lines_v2/c05s03l02.wav",
+              "start": 1134.2279290000006,
+              "duration": 4.005854,
+              "gap": 0.2,
+              "end": 1138.2337830000006
+            },
+            {
+              "speaker": "xiaoman",
+              "text": "那不是灯光，是晾在窗边的蓝布，灯塔顶部今晚好像没有转起来。",
+              "pose": "think",
+              "id": "c05s03l03",
+              "audio": "audio/lines_v2/c05s03l03.wav",
+              "start": 1138.4337830000006,
+              "duration": 5.382833,
+              "gap": 0.2,
+              "end": 1143.8166160000005
+            },
+            {
+              "speaker": "narrator",
+              "text": "阿兜眯起眼睛，果然看见灯室一片昏暗，只有海风穿过栏杆，发出低低的呼声。",
+              "pose": "sad",
+              "id": "c05s03l04",
+              "audio": "audio/lines_v2/c05s03l04.wav",
+              "start": 1144.0166160000006,
+              "duration": 6.395875,
+              "gap": 0.24,
+              "end": 1150.4124910000005
+            },
+            {
+              "speaker": "adou",
+              "text": "也许爷爷还没到点灯的时间，我们先把船靠岸，别自己吓自己。",
+              "pose": "think",
+              "id": "c05s03l05",
+              "audio": "audio/lines_v2/c05s03l05.wav",
+              "start": 1150.6524910000005,
+              "duration": 5.012625,
+              "gap": 0.2,
+              "end": 1155.6651160000006
+            },
+            {
+              "speaker": "narrator",
+              "text": "他们把小船系在石阶旁，收起木桨，沿着湿滑的小路走向灯塔。",
+              "pose": "work",
+              "id": "c05s03l06",
+              "audio": "audio/lines_v2/c05s03l06.wav",
+              "start": 1155.8651160000004,
+              "duration": 5.225875,
+              "gap": 0.24,
+              "end": 1161.0909910000005
+            },
+            {
+              "speaker": "xiaoman",
+              "text": "你走里面，我靠着栏杆，石阶上有海水，踩中间会稳一些。",
+              "pose": "stand",
+              "id": "c05s03l07",
+              "audio": "audio/lines_v2/c05s03l07.wav",
+              "start": 1161.3309910000005,
+              "duration": 4.905125,
+              "gap": 0.2,
+              "end": 1166.2361160000005
+            },
+            {
+              "speaker": "adou",
+              "text": "我现在不怕这段石阶，比起雨谷的溪水，它至少不会突然跑起来。",
+              "pose": "happy",
+              "id": "c05s03l08",
+              "audio": "audio/lines_v2/c05s03l08.wav",
+              "start": 1166.4361160000005,
+              "duration": 5.202083,
+              "gap": 0.2,
+              "end": 1171.6381990000004
+            },
+            {
+              "speaker": "narrator",
+              "text": "灯塔的木门半开着，屋里传来缓慢的搬动声，还有金属轻轻碰撞的声响。",
+              "pose": "stand",
+              "id": "c05s03l09",
+              "audio": "audio/lines_v2/c05s03l09.wav",
+              "start": 1171.8381990000005,
+              "duration": 5.733938,
+              "gap": 0.24,
+              "end": 1177.5721370000006
+            },
+            {
+              "speaker": "adou",
+              "text": "陶爷爷，我是顺风邮局的阿兜，有一封给您的信，我们送来了。",
+              "pose": "stand",
+              "id": "c05s03l10",
+              "audio": "audio/lines_v2/c05s03l10.wav",
+              "start": 1177.8121370000006,
+              "duration": 4.7515,
+              "gap": 0.2,
+              "end": 1182.5636370000007
+            },
+            {
+              "speaker": "narrator",
+              "text": "屋里的声音停了一会儿，一个戴着圆眼镜和深蓝帽子的老海龟慢慢转过身。",
+              "pose": "stand",
+              "id": "c05s03l11",
+              "audio": "audio/lines_v2/c05s03l11.wav",
+              "start": 1182.7636370000005,
+              "duration": 5.705313,
+              "gap": 0.24,
+              "end": 1188.4689500000004
+            },
+            {
+              "speaker": "narrator",
+              "text": "陶爷爷的目光落在阿兜胸前的邮包上，又看了看他们湿透的裤脚，连忙把椅子往炉边挪。",
+              "pose": "happy",
+              "id": "c05s03l12",
+              "audio": "audio/lines_v2/c05s03l12.wav",
+              "start": 1188.7089500000004,
+              "duration": 6.846708,
+              "gap": 0.24,
+              "end": 1195.5556580000004
+            },
+            {
+              "speaker": "adou",
+              "text": "爷爷，您先别忙，我们路上一切都好，只是灯塔的灯好像出了点问题。",
+              "pose": "sad",
+              "id": "c05s03l13",
+              "audio": "audio/lines_v2/c05s03l13.wav",
+              "start": 1195.7956580000005,
+              "duration": 5.674521,
+              "gap": 0.2,
+              "end": 1201.4701790000004
+            },
+            {
+              "speaker": "tao",
+              "text": "辛苦你们了，这么大的风，还从那么远的地方赶来，快到火边暖暖。",
+              "pose": "happy",
+              "id": "c05s03l14",
+              "audio": "audio/lines_v2/c05s03l14.wav",
+              "start": 1201.6701790000004,
+              "duration": 5.153875,
+              "gap": 0.2,
+              "end": 1206.8240540000004
+            }
+          ],
+          "duration": 80.79783299999986,
+          "end": 1207.8740540000003
+        }
+      ],
+      "end": 1207.8740540000003,
+      "duration": 245.7969199999999
+    },
+    {
+      "number": 6,
+      "title": "灯塔下的来信",
+      "start": 1207.8740540000003,
+      "title_duration": 3.6,
+      "scenes": [
+        {
+          "index": 1,
+          "background": "lighthouse",
+          "mood": "炉火旁的初次见面",
+          "start": 1211.4740540000003,
+          "lines": [
+            {
+              "speaker": "narrator",
+              "text": "陶爷爷把他们领到小壁炉前，锅里的鱼汤冒着热气，墙上挂着许多旧船的照片。",
+              "pose": "happy",
+              "id": "c06s01l01",
+              "audio": "audio/lines_v2/c06s01l01.wav",
+              "start": 1212.1240540000003,
+              "duration": 6.204479,
+              "gap": 0.24,
+              "end": 1218.3285330000003
+            },
+            {
+              "speaker": "tao",
+              "text": "先把湿围巾解下来，鞋子也放到炉边，灯塔的石阶可不会替你们留住热气。",
+              "pose": "happy",
+              "id": "c06s01l02",
+              "audio": "audio/lines_v2/c06s01l02.wav",
+              "start": 1218.5685330000003,
+              "duration": 5.951146,
+              "gap": 0.2,
+              "end": 1224.5196790000005
+            },
+            {
+              "speaker": "adou",
+              "text": "我不累，还是先把信给您，它在邮包里待了很久，应该早点出来。",
+              "pose": "work",
+              "id": "c06s01l03",
+              "audio": "audio/lines_v2/c06s01l03.wav",
+              "start": 1224.7196790000003,
+              "duration": 5.279813,
+              "gap": 0.2,
+              "end": 1229.9994920000004
+            },
+            {
+              "speaker": "narrator",
+              "text": "阿兜解开油布袋，双手取出那封边角发黄的信，轻轻放在陶爷爷掌心。",
+              "pose": "work",
+              "id": "c06s01l04",
+              "audio": "audio/lines_v2/c06s01l04.wav",
+              "start": 1230.1994920000002,
+              "duration": 5.810875,
+              "gap": 0.24,
+              "end": 1236.010367
+            },
+            {
+              "speaker": "tao",
+              "text": "这是小帆的字，信封都磨成这样了，它一定走过一段不平凡的路。",
+              "pose": "sad",
+              "id": "c06s01l05",
+              "audio": "audio/lines_v2/c06s01l05.wav",
+              "start": 1236.250367,
+              "duration": 5.153875,
+              "gap": 0.2,
+              "end": 1241.404242
+            },
+            {
+              "speaker": "xiaoman",
+              "text": "它卡在旧邮袋的夹层里，阿兜发现后，我们就一路按地址送来了。",
+              "pose": "stand",
+              "id": "c06s01l06",
+              "audio": "audio/lines_v2/c06s01l06.wav",
+              "start": 1241.604242,
+              "duration": 5.143979,
+              "gap": 0.2,
+              "end": 1246.748221
+            },
+            {
+              "speaker": "tao",
+              "text": "你们送来的不只是一封信，也许是一封等了很久的平安消息。",
+              "pose": "happy",
+              "id": "c06s01l07",
+              "audio": "audio/lines_v2/c06s01l07.wav",
+              "start": 1246.948221,
+              "duration": 4.807917,
+              "gap": 0.2,
+              "end": 1251.7561380000002
+            },
+            {
+              "speaker": "adou",
+              "text": "信没有湿，也没有被折坏，我只在过河时把它抱得太紧，压出了一点褶皱。",
+              "pose": "sad",
+              "id": "c06s01l08",
+              "audio": "audio/lines_v2/c06s01l08.wav",
+              "start": 1251.956138,
+              "duration": 5.780188,
+              "gap": 0.2,
+              "end": 1257.736326
+            },
+            {
+              "speaker": "tao",
+              "text": "纸上的褶皱不碍事，能到这里，就已经很好了。",
+              "pose": "happy",
+              "id": "c06s01l09",
+              "audio": "audio/lines_v2/c06s01l09.wav",
+              "start": 1257.936326,
+              "duration": 3.799917,
+              "gap": 0.2,
+              "end": 1261.736243
+            },
+            {
+              "speaker": "narrator",
+              "text": "陶爷爷戴上圆眼镜，用小刀慢慢裁开信封，炉火映着他深蓝帽子的边缘。",
+              "pose": "work",
+              "id": "c06s01l10",
+              "audio": "audio/lines_v2/c06s01l10.wav",
+              "start": 1261.936243,
+              "duration": 5.887813,
+              "gap": 0.24,
+              "end": 1267.8240560000002
+            },
+            {
+              "speaker": "adou",
+              "text": "我们去窗边等，不偷看您的信，也不偷听小帆船长说了什么。",
+              "pose": "happy",
+              "id": "c06s01l11",
+              "audio": "audio/lines_v2/c06s01l11.wav",
+              "start": 1268.0640560000002,
+              "duration": 4.667729,
+              "gap": 0.2,
+              "end": 1272.7317850000002
+            },
+            {
+              "speaker": "tao",
+              "text": "不用躲，小帆若知道是你们送来的，一定会愿意让你们听见。",
+              "pose": "happy",
+              "id": "c06s01l12",
+              "audio": "audio/lines_v2/c06s01l12.wav",
+              "start": 1272.9317850000002,
+              "duration": 4.702563,
+              "gap": 0.2,
+              "end": 1277.6343480000003
+            },
+            {
+              "speaker": "narrator",
+              "text": "陶爷爷读了一段，用指腹轻轻抹平信纸上的折痕，窗外的风声仿佛也远了一些。",
+              "pose": "sad",
+              "id": "c06s01l13",
+              "audio": "audio/lines_v2/c06s01l13.wav",
+              "start": 1277.8343480000003,
+              "duration": 6.233104,
+              "gap": 0.24,
+              "end": 1284.0674520000002
+            },
+            {
+              "speaker": "adou",
+              "text": "小帆船长有没有说，海风号什么时候经过礁石湾？",
+              "pose": "think",
+              "id": "c06s01l14",
+              "audio": "audio/lines_v2/c06s01l14.wav",
+              "start": 1284.3074520000002,
+              "duration": 4.061708,
+              "gap": 0.2,
+              "end": 1288.3691600000002
+            }
+          ],
+          "duration": 77.9451059999999,
+          "end": 1289.4191600000001
+        },
+        {
+          "index": 2,
+          "background": "lighthouse",
+          "mood": "信里的归期与灯塔的责任",
+          "start": 1289.4191600000001,
+          "lines": [
+            {
+              "speaker": "narrator",
+              "text": "陶爷爷把信纸往炉火边挪了挪，接着往下读，眼神时而停在纸上，时而望向窗外。",
+              "pose": "think",
+              "id": "c06s02l01",
+              "audio": "audio/lines_v2/c06s02l01.wav",
+              "start": 1290.0691600000002,
+              "duration": 6.789479,
+              "gap": 0.24,
+              "end": 1296.8586390000003
+            },
+            {
+              "speaker": "tao",
+              "text": "小帆说，海风号去了很远的北方，这次满载而归，会在北风初起时返航。",
+              "pose": "happy",
+              "id": "c06s02l02",
+              "audio": "audio/lines_v2/c06s02l02.wav",
+              "start": 1297.0986390000003,
+              "duration": 5.966938,
+              "gap": 0.2,
+              "end": 1303.0655770000003
+            },
+            {
+              "speaker": "adou",
+              "text": "信封上也有北风初起，原来她真的是在告诉您回家的日子。",
+              "pose": "happy",
+              "id": "c06s02l03",
+              "audio": "audio/lines_v2/c06s02l03.wav",
+              "start": 1303.2655770000003,
+              "duration": 4.617938,
+              "gap": 0.2,
+              "end": 1307.8835150000004
+            },
+            {
+              "speaker": "tao",
+              "text": "信里算着航程，说海风号会在今夜靠近礁石湾，若有灯塔的光，就能避开浅滩。",
+              "pose": "sad",
+              "id": "c06s02l04",
+              "audio": "audio/lines_v2/c06s02l04.wav",
+              "start": 1308.0835150000003,
+              "duration": 6.583333,
+              "gap": 0.2,
+              "end": 1314.6668480000003
+            },
+            {
+              "speaker": "xiaoman",
+              "text": "可是灯塔顶部的灯没有亮，是因为这场风暴吗？",
+              "pose": "think",
+              "id": "c06s02l05",
+              "audio": "audio/lines_v2/c06s02l05.wav",
+              "start": 1314.8668480000003,
+              "duration": 4.008125,
+              "gap": 0.2,
+              "end": 1318.8749730000004
+            },
+            {
+              "speaker": "tao",
+              "text": "昨夜大风弄坏了旋转机构，灯还能亮，却不能转动，远处的船很难注意到。",
+              "pose": "sad",
+              "id": "c06s02l06",
+              "audio": "audio/lines_v2/c06s02l06.wav",
+              "start": 1319.0749730000005,
+              "duration": 5.891438,
+              "gap": 0.2,
+              "end": 1324.9664110000006
+            },
+            {
+              "speaker": "adou",
+              "text": "那我们帮您修好它，至少让海风号明早能看见光。",
+              "pose": "stand",
+              "id": "c06s02l07",
+              "audio": "audio/lines_v2/c06s02l07.wav",
+              "start": 1325.1664110000004,
+              "duration": 4.223208,
+              "gap": 0.2,
+              "end": 1329.3896190000005
+            },
+            {
+              "speaker": "tao",
+              "text": "修理不像递一封信那么简单，上面又窄又冷，有些零件也可能已经变形。",
+              "pose": "think",
+              "id": "c06s02l08",
+              "audio": "audio/lines_v2/c06s02l08.wav",
+              "start": 1329.5896190000003,
+              "duration": 5.951146,
+              "gap": 0.2,
+              "end": 1335.5407650000004
+            },
+            {
+              "speaker": "xiaoman",
+              "text": "我带了工具，也修过风车和小船，可以先检查，再决定怎么做。",
+              "pose": "happy",
+              "id": "c06s02l09",
+              "audio": "audio/lines_v2/c06s02l09.wav",
+              "start": 1335.7407650000002,
+              "duration": 5.116646,
+              "gap": 0.2,
+              "end": 1340.8574110000002
+            },
+            {
+              "speaker": "tao",
+              "text": "有你们帮忙当然好，但我们只做安全的事，若修不好，就立刻想别的办法。",
+              "pose": "stand",
+              "id": "c06s02l10",
+              "audio": "audio/lines_v2/c06s02l10.wav",
+              "start": 1341.0574110000002,
+              "duration": 5.891438,
+              "gap": 0.2,
+              "end": 1346.9488490000003
+            },
+            {
+              "speaker": "adou",
+              "text": "我听您的安排，不逞强，也不爬到没有栏杆的地方。",
+              "pose": "stand",
+              "id": "c06s02l11",
+              "audio": "audio/lines_v2/c06s02l11.wav",
+              "start": 1347.1488490000002,
+              "duration": 4.033771,
+              "gap": 0.2,
+              "end": 1351.18262
+            },
+            {
+              "speaker": "xiaoman",
+              "text": "明天清晨之前，我们还有一段时间，先把能用的零件列出来，免得上下跑一趟又一趟。",
+              "pose": "think",
+              "id": "c06s02l12",
+              "audio": "audio/lines_v2/c06s02l12.wav",
+              "start": 1351.38262,
+              "duration": 6.733875,
+              "gap": 0.2,
+              "end": 1358.116495
+            },
+            {
+              "speaker": "adou",
+              "text": "我去搬工具箱，你陪爷爷慢慢走，楼梯上的风可能比屋里大。",
+              "pose": "stand",
+              "id": "c06s02l13",
+              "audio": "audio/lines_v2/c06s02l13.wav",
+              "start": 1358.316495,
+              "duration": 4.885083,
+              "gap": 0.2,
+              "end": 1363.201578
+            },
+            {
+              "speaker": "narrator",
+              "text": "陶爷爷把信仔细折好，放进贴身的口袋，然后拿起一盏手提灯，带他们走向旋转楼梯。",
+              "pose": "work",
+              "id": "c06s02l14",
+              "audio": "audio/lines_v2/c06s02l14.wav",
+              "start": 1363.401578,
+              "duration": 6.95225,
+              "gap": 0.24,
+              "end": 1370.353828
+            }
+          ],
+          "duration": 82.02466799999979,
+          "end": 1371.443828
+        },
+        {
+          "index": 3,
+          "background": "lamproom",
+          "mood": "灯室里的故障比想象中复杂",
+          "start": 1371.443828,
+          "lines": [
+            {
+              "speaker": "narrator",
+              "text": "灯室位于灯塔最高处，巨大的玻璃灯被铜环围着，窗外的海浪正一遍遍撞向礁石。",
+              "pose": "stand",
+              "id": "c06s03l01",
+              "audio": "audio/lines_v2/c06s03l01.wav",
+              "start": 1372.093828,
+              "duration": 6.760875,
+              "gap": 0.24,
+              "end": 1378.854703
+            },
+            {
+              "speaker": "xiaoman",
+              "text": "让我先看看底部的转盘，这里有铁链，还有齿轮，问题可能不止一个。",
+              "pose": "think",
+              "id": "c06s03l02",
+              "audio": "audio/lines_v2/c06s03l02.wav",
+              "start": 1379.094703,
+              "duration": 5.566979,
+              "gap": 0.2,
+              "end": 1384.661682
+            },
+            {
+              "speaker": "tao",
+              "text": "风把检修盖掀开了，雨水进来后，齿轮有些发涩，铁链也脱出了轨道。",
+              "pose": "sad",
+              "id": "c06s03l03",
+              "audio": "audio/lines_v2/c06s03l03.wav",
+              "start": 1384.861682,
+              "duration": 5.710563,
+              "gap": 0.2,
+              "end": 1390.572245
+            },
+            {
+              "speaker": "adou",
+              "text": "这个大绞车是做什么用的？看起来和自行车的脚踏有点像。",
+              "pose": "think",
+              "id": "c06s03l04",
+              "audio": "audio/lines_v2/c06s03l04.wav",
+              "start": 1390.7722449999999,
+              "duration": 4.773396,
+              "gap": 0.2,
+              "end": 1395.545641
+            },
+            {
+              "speaker": "tao",
+              "text": "转动它可以带动灯座，让光一圈圈扫过海面，现在中间的木楔卡住了。",
+              "pose": "work",
+              "id": "c06s03l05",
+              "audio": "audio/lines_v2/c06s03l05.wav",
+              "start": 1395.745641,
+              "duration": 5.756229,
+              "gap": 0.2,
+              "end": 1401.50187
+            },
+            {
+              "speaker": "narrator",
+              "text": "小满钻到检修台旁，用小灯照着齿轮，阿兜帮忙扶住松动的铁盖。",
+              "pose": "work",
+              "id": "c06s03l06",
+              "audio": "audio/lines_v2/c06s03l06.wav",
+              "start": 1401.7018699999999,
+              "duration": 5.388646,
+              "gap": 0.24,
+              "end": 1407.090516
+            },
+            {
+              "speaker": "xiaoman",
+              "text": "齿轮没有断，但铁链歪了，木楔也胀住了，得先把它退出来。",
+              "pose": "think",
+              "id": "c06s03l07",
+              "audio": "audio/lines_v2/c06s03l07.wav",
+              "start": 1407.3305159999998,
+              "duration": 5.010875,
+              "gap": 0.2,
+              "end": 1412.3413909999997
+            },
+            {
+              "speaker": "tao",
+              "text": "工具柜里有备用的木销和绳索，只是我的手不如从前稳，攀爬也慢了。",
+              "pose": "sad",
+              "id": "c06s03l08",
+              "audio": "audio/lines_v2/c06s03l08.wav",
+              "start": 1412.5413909999997,
+              "duration": 5.726354,
+              "gap": 0.2,
+              "end": 1418.2677449999996
+            },
+            {
+              "speaker": "adou",
+              "text": "重一点的活交给我，我骑车练出了腿劲，也能稳稳地扶住东西。",
+              "pose": "happy",
+              "id": "c06s03l09",
+              "audio": "audio/lines_v2/c06s03l09.wav",
+              "start": 1418.4677449999997,
+              "duration": 4.857167,
+              "gap": 0.2,
+              "end": 1423.3249119999996
+            },
+            {
+              "speaker": "xiaoman",
+              "text": "先说好，上去以后听陶爷爷指挥，不能因为自己腿劲大就乱拧。",
+              "pose": "stand",
+              "id": "c06s03l10",
+              "audio": "audio/lines_v2/c06s03l10.wav",
+              "start": 1423.5249119999996,
+              "duration": 5.198708,
+              "gap": 0.2,
+              "end": 1428.7236199999995
+            },
+            {
+              "speaker": "adou",
+              "text": "明白，我当你的助手，你说扶哪里，我就扶哪里。",
+              "pose": "stand",
+              "id": "c06s03l11",
+              "audio": "audio/lines_v2/c06s03l11.wav",
+              "start": 1428.9236199999996,
+              "duration": 3.983958,
+              "gap": 0.2,
+              "end": 1432.9075779999996
+            },
+            {
+              "speaker": "tao",
+              "text": "先把检修盖固定好，别让风再灌进来，也别把工具放在栏杆边。",
+              "pose": "think",
+              "id": "c06s03l12",
+              "audio": "audio/lines_v2/c06s03l12.wav",
+              "start": 1433.1075779999996,
+              "duration": 5.229375,
+              "gap": 0.2,
+              "end": 1438.3369529999995
+            },
+            {
+              "speaker": "adou",
+              "text": "我来固定，扳手和螺丝都放进盒子里，不让它们去海里旅行。",
+              "pose": "work",
+              "id": "c06s03l13",
+              "audio": "audio/lines_v2/c06s03l13.wav",
+              "start": 1438.5369529999996,
+              "duration": 4.906979,
+              "gap": 0.2,
+              "end": 1443.4439319999997
+            },
+            {
+              "speaker": "narrator",
+              "text": "三人把工具一件件摆好，窗外的风仍在吹，灯室里的小灯却稳稳亮着。",
+              "pose": "work",
+              "id": "c06s03l14",
+              "audio": "audio/lines_v2/c06s03l14.wav",
+              "start": 1443.6439319999995,
+              "duration": 5.782271,
+              "gap": 0.24,
+              "end": 1449.4262029999995
+            }
+          ],
+          "duration": 79.07237499999951,
+          "end": 1450.5162029999995
+        }
+      ],
+      "end": 1450.5162029999995,
+      "duration": 242.6421489999991
+    },
+    {
+      "number": 7,
+      "title": "连夜亮起的灯光",
+      "start": 1450.5162029999995,
+      "title_duration": 3.6,
+      "scenes": [
+        {
+          "index": 1,
+          "background": "lamproom",
+          "mood": "分工修理，时间一分一秒过去",
+          "start": 1454.1162029999994,
+          "lines": [
+            {
+              "speaker": "narrator",
+              "text": "小满先松开压住木楔的铁扣，陶爷爷在一旁调整齿轮，阿兜则把脱出的铁链慢慢托回轨道。",
+              "pose": "work",
+              "id": "c07s01l01",
+              "audio": "audio/lines_v2/c07s01l01.wav",
+              "start": 1454.7662029999995,
+              "duration": 7.31725,
+              "gap": 0.24,
+              "end": 1462.0834529999995
+            },
+            {
+              "speaker": "xiaoman",
+              "text": "左边再抬一点，别让链条扭住，对，就是这个位置。",
+              "pose": "work",
+              "id": "c07s01l02",
+              "audio": "audio/lines_v2/c07s01l02.wav",
+              "start": 1462.3234529999995,
+              "duration": 4.270646,
+              "gap": 0.2,
+              "end": 1466.5940989999995
+            },
+            {
+              "speaker": "adou",
+              "text": "我的手已经酸了，不过链条没有滑，我还能再坚持一会儿。",
+              "pose": "work",
+              "id": "c07s01l03",
+              "audio": "audio/lines_v2/c07s01l03.wav",
+              "start": 1466.7940989999995,
+              "duration": 4.484354,
+              "gap": 0.2,
+              "end": 1471.2784529999994
+            },
+            {
+              "speaker": "tao",
+              "text": "不用硬撑，先放到木架上歇一歇，我们不是在和谁比赛。",
+              "pose": "happy",
+              "id": "c07s01l04",
+              "audio": "audio/lines_v2/c07s01l04.wav",
+              "start": 1471.4784529999995,
+              "duration": 4.461979,
+              "gap": 0.2,
+              "end": 1475.9404319999994
+            },
+            {
+              "speaker": "narrator",
+              "text": "阿兜甩了甩翅膀，喝了一口温水，又重新握住冰凉的铁链。",
+              "pose": "work",
+              "id": "c07s01l05",
+              "audio": "audio/lines_v2/c07s01l05.wav",
+              "start": 1476.1404319999995,
+              "duration": 4.755313,
+              "gap": 0.24,
+              "end": 1480.8957449999994
+            },
+            {
+              "speaker": "xiaoman",
+              "text": "木楔退出来了，可转盘还是歪的，好像有一根旧销子断在里面。",
+              "pose": "sad",
+              "id": "c07s01l06",
+              "audio": "audio/lines_v2/c07s01l06.wav",
+              "start": 1481.1357449999994,
+              "duration": 5.065583,
+              "gap": 0.2,
+              "end": 1486.2013279999994
+            },
+            {
+              "speaker": "tao",
+              "text": "备用销子在最下面的抽屉里，尺寸稍长，需要慢慢磨到合适。",
+              "pose": "think",
+              "id": "c07s01l07",
+              "audio": "audio/lines_v2/c07s01l07.wav",
+              "start": 1486.4013279999995,
+              "duration": 5.0485,
+              "gap": 0.2,
+              "end": 1491.4498279999996
+            },
+            {
+              "speaker": "adou",
+              "text": "我来磨，这个活不需要爬高，只要像踩车一样保持节奏。",
+              "pose": "happy",
+              "id": "c07s01l08",
+              "audio": "audio/lines_v2/c07s01l08.wav",
+              "start": 1491.6498279999994,
+              "duration": 4.512271,
+              "gap": 0.2,
+              "end": 1496.1620989999994
+            },
+            {
+              "speaker": "narrator",
+              "text": "阿兜坐在小凳上，用砂纸一点一点打磨木销，小满则清理齿轮里的锈屑。",
+              "pose": "work",
+              "id": "c07s01l09",
+              "audio": "audio/lines_v2/c07s01l09.wav",
+              "start": 1496.3620989999995,
+              "duration": 5.945042,
+              "gap": 0.24,
+              "end": 1502.3071409999995
+            },
+            {
+              "speaker": "tao",
+              "text": "慢一些，销子若太细，转盘受力后还会松动。",
+              "pose": "stand",
+              "id": "c07s01l10",
+              "audio": "audio/lines_v2/c07s01l10.wav",
+              "start": 1502.5471409999996,
+              "duration": 3.905292,
+              "gap": 0.2,
+              "end": 1506.4524329999995
+            },
+            {
+              "speaker": "adou",
+              "text": "我知道，每磨几下就试一次，不让它一下子变得太瘦。",
+              "pose": "happy",
+              "id": "c07s01l11",
+              "audio": "audio/lines_v2/c07s01l11.wav",
+              "start": 1506.6524329999995,
+              "duration": 4.273021,
+              "gap": 0.2,
+              "end": 1510.9254539999995
+            },
+            {
+              "speaker": "narrator",
+              "text": "陶爷爷从楼下端来热茶，又把干布搭在他们肩上，让他们歇一会儿再继续。",
+              "pose": "happy",
+              "id": "c07s01l12",
+              "audio": "audio/lines_v2/c07s01l12.wav",
+              "start": 1511.1254539999995,
+              "duration": 5.705313,
+              "gap": 0.24,
+              "end": 1516.8307669999995
+            },
+            {
+              "speaker": "tao",
+              "text": "先暖一暖手，机械也需要休息，你们已经把最难的部分做完了。",
+              "pose": "happy",
+              "id": "c07s01l13",
+              "audio": "audio/lines_v2/c07s01l13.wav",
+              "start": 1517.0707669999995,
+              "duration": 4.958938,
+              "gap": 0.2,
+              "end": 1522.0297049999995
+            },
+            {
+              "speaker": "narrator",
+              "text": "不知过了多久，新的木销终于装回孔里，小满轻轻转动手柄，齿轮发出顺畅的咔哒声。",
+              "pose": "work",
+              "id": "c07s01l14",
+              "audio": "audio/lines_v2/c07s01l14.wav",
+              "start": 1522.2297049999995,
+              "duration": 6.895042,
+              "gap": 0.24,
+              "end": 1529.1247469999996
+            }
+          ],
+          "duration": 76.09854400000017,
+          "end": 1530.2147469999995
+        },
+        {
+          "index": 2,
+          "background": "lighthouse",
+          "mood": "阿兜登上高平台，克服紧张",
+          "start": 1530.2147469999995,
+          "lines": [
+            {
+              "speaker": "narrator",
+              "text": "最后还需要有人登上灯室外的小平台，把卡住的风向标和绳索分开。",
+              "pose": "think",
+              "id": "c07s02l01",
+              "audio": "audio/lines_v2/c07s02l01.wav",
+              "start": 1530.8647469999996,
+              "duration": 5.542542,
+              "gap": 0.24,
+              "end": 1536.4072889999995
+            },
+            {
+              "speaker": "adou",
+              "text": "我去吧，楼梯我已经走过一遍，平台也有栏杆，只要系好安全绳就行。",
+              "pose": "stand",
+              "id": "c07s02l02",
+              "audio": "audio/lines_v2/c07s02l02.wav",
+              "start": 1536.6472889999995,
+              "duration": 5.758313,
+              "gap": 0.2,
+              "end": 1542.4056019999996
+            },
+            {
+              "speaker": "tao",
+              "text": "风大时不要站直，膝盖放低，每一步都踩实，眼睛看着脚下的木板。",
+              "pose": "sad",
+              "id": "c07s02l03",
+              "audio": "audio/lines_v2/c07s02l03.wav",
+              "start": 1542.6056019999996,
+              "duration": 5.545479,
+              "gap": 0.2,
+              "end": 1548.1510809999995
+            },
+            {
+              "speaker": "xiaoman",
+              "text": "我在下面拉着绳子，你要是觉得不对，就立刻退回来，听见没有？",
+              "pose": "sad",
+              "id": "c07s02l04",
+              "audio": "audio/lines_v2/c07s02l04.wav",
+              "start": 1548.3510809999996,
+              "duration": 5.065583,
+              "gap": 0.2,
+              "end": 1553.4166639999996
+            },
+            {
+              "speaker": "adou",
+              "text": "听见了，我又不是去和海风打架，只是去解开一团不听话的绳子。",
+              "pose": "happy",
+              "id": "c07s02l05",
+              "audio": "audio/lines_v2/c07s02l05.wav",
+              "start": 1553.6166639999997,
+              "duration": 5.118292,
+              "gap": 0.2,
+              "end": 1558.7349559999998
+            },
+            {
+              "speaker": "narrator",
+              "text": "阿兜系好安全绳，沿着窄梯向上爬，他把骑车时保持平衡的办法用在每一步上。",
+              "pose": "work",
+              "id": "c07s02l06",
+              "audio": "audio/lines_v2/c07s02l06.wav",
+              "start": 1558.9349559999996,
+              "duration": 6.415583,
+              "gap": 0.24,
+              "end": 1565.3505389999996
+            },
+            {
+              "speaker": "narrator",
+              "text": "到了平台，他没有往海面看，只盯着绳结和栏杆，慢慢挪动脚步。",
+              "pose": "scared",
+              "id": "c07s02l07",
+              "audio": "audio/lines_v2/c07s02l07.wav",
+              "start": 1565.5905389999996,
+              "duration": 5.311708,
+              "gap": 0.24,
+              "end": 1570.9022469999995
+            },
+            {
+              "speaker": "adou",
+              "text": "绳子缠住铁钩了，我先把它从左边绕出来，再松开压住的一角。",
+              "pose": "work",
+              "id": "c07s02l08",
+              "audio": "audio/lines_v2/c07s02l08.wav",
+              "start": 1571.1422469999995,
+              "duration": 5.146229,
+              "gap": 0.2,
+              "end": 1576.2884759999995
+            },
+            {
+              "speaker": "tao",
+              "text": "不急，铁钩旁边有旧裂口，手不要扶那里。",
+              "pose": "stand",
+              "id": "c07s02l09",
+              "audio": "audio/lines_v2/c07s02l09.wav",
+              "start": 1576.4884759999995,
+              "duration": 3.724417,
+              "gap": 0.2,
+              "end": 1580.2128929999994
+            },
+            {
+              "speaker": "narrator",
+              "text": "阿兜点点头，用嘴轻轻咬住绳头，翅膀稳住栏杆，终于把缠紧的绳索解开。",
+              "pose": "work",
+              "id": "c07s02l10",
+              "audio": "audio/lines_v2/c07s02l10.wav",
+              "start": 1580.4128929999995,
+              "duration": 6.290313,
+              "gap": 0.24,
+              "end": 1586.7032059999995
+            },
+            {
+              "speaker": "adou",
+              "text": "解开了，风向标能动了，我现在慢慢退回去。",
+              "pose": "happy",
+              "id": "c07s02l11",
+              "audio": "audio/lines_v2/c07s02l11.wav",
+              "start": 1586.9432059999995,
+              "duration": 3.772625,
+              "gap": 0.2,
+              "end": 1590.7158309999995
+            },
+            {
+              "speaker": "xiaoman",
+              "text": "好样的，脚踩稳再转身，我和陶爷爷都在这里等你。",
+              "pose": "happy",
+              "id": "c07s02l12",
+              "audio": "audio/lines_v2/c07s02l12.wav",
+              "start": 1590.9158309999996,
+              "duration": 4.270646,
+              "gap": 0.2,
+              "end": 1595.1864769999995
+            },
+            {
+              "speaker": "narrator",
+              "text": "阿兜慢慢退回灯室，翅膀上沾着细小的水珠，小满立刻收好安全绳，陶爷爷关上平台的门。",
+              "pose": "work",
+              "id": "c07s02l13",
+              "audio": "audio/lines_v2/c07s02l13.wav",
+              "start": 1595.3864769999996,
+              "duration": 7.240313,
+              "gap": 0.24,
+              "end": 1602.6267899999996
+            },
+            {
+              "speaker": "xiaoman",
+              "text": "先喝口热茶，你的声音都被风吹得发颤了，等会儿还要靠你转绞车。",
+              "pose": "happy",
+              "id": "c07s02l14",
+              "audio": "audio/lines_v2/c07s02l14.wav",
+              "start": 1602.8667899999996,
+              "duration": 5.226042,
+              "gap": 0.2,
+              "end": 1608.0928319999996
+            }
+          ],
+          "duration": 78.92808500000001,
+          "end": 1609.1428319999995
+        },
+        {
+          "index": 3,
+          "background": "lamproom",
+          "mood": "灯光重新扫过海面，远方传来回应",
+          "start": 1609.1428319999995,
+          "lines": [
+            {
+              "speaker": "narrator",
+              "text": "阿兜喝完热茶，重新站到绞车旁，小满扣紧最后一枚卡扣，陶爷爷检查灯芯和反光镜。",
+              "pose": "work",
+              "id": "c07s03l01",
+              "audio": "audio/lines_v2/c07s03l01.wav",
+              "start": 1609.7928319999996,
+              "duration": 7.163375,
+              "gap": 0.24,
+              "end": 1616.9562069999997
+            },
+            {
+              "speaker": "tao",
+              "text": "可以试灯了，阿兜，你来转绞车，像平时骑车那样，不快不慢。",
+              "pose": "stand",
+              "id": "c07s03l02",
+              "audio": "audio/lines_v2/c07s03l02.wav",
+              "start": 1617.1962069999997,
+              "duration": 5.124021,
+              "gap": 0.2,
+              "end": 1622.3202279999998
+            },
+            {
+              "speaker": "adou",
+              "text": "明白，一圈一圈来，不突然用力，也不半途停下来。",
+              "pose": "work",
+              "id": "c07s03l03",
+              "audio": "audio/lines_v2/c07s03l03.wav",
+              "start": 1622.5202279999996,
+              "duration": 4.195271,
+              "gap": 0.2,
+              "end": 1626.7154989999997
+            },
+            {
+              "speaker": "narrator",
+              "text": "阿兜握住绞车手柄，肩膀随着节奏起伏，齿轮开始转动，灯座也跟着缓缓旋转。",
+              "pose": "work",
+              "id": "c07s03l04",
+              "audio": "audio/lines_v2/c07s03l04.wav",
+              "start": 1626.9154989999997,
+              "duration": 6.606979,
+              "gap": 0.24,
+              "end": 1633.5224779999996
+            },
+            {
+              "speaker": "xiaoman",
+              "text": "链条回到轨道上了，声音也稳了，再快一点点就好。",
+              "pose": "happy",
+              "id": "c07s03l05",
+              "audio": "audio/lines_v2/c07s03l05.wav",
+              "start": 1633.7624779999996,
+              "duration": 4.349042,
+              "gap": 0.2,
+              "end": 1638.1115199999997
+            },
+            {
+              "speaker": "narrator",
+              "text": "陶爷爷点亮灯芯，明亮的光穿过玻璃，越过栏杆，第一次扫向漆黑的海湾。",
+              "pose": "happy",
+              "id": "c07s03l06",
+              "audio": "audio/lines_v2/c07s03l06.wav",
+              "start": 1638.3115199999997,
+              "duration": 5.887813,
+              "gap": 0.24,
+              "end": 1644.1993329999998
+            },
+            {
+              "speaker": "adou",
+              "text": "亮了，它真的转起来了，整片海面都被照出一条长长的光路。",
+              "pose": "happy",
+              "id": "c07s03l07",
+              "audio": "audio/lines_v2/c07s03l07.wav",
+              "start": 1644.4393329999998,
+              "duration": 4.773396,
+              "gap": 0.2,
+              "end": 1649.2127289999999
+            },
+            {
+              "speaker": "tao",
+              "text": "好，好，只要保持这个速度，礁石湾就能看清了。",
+              "pose": "happy",
+              "id": "c07s03l08",
+              "audio": "audio/lines_v2/c07s03l08.wav",
+              "start": 1649.412729,
+              "duration": 4.221396,
+              "gap": 0.2,
+              "end": 1653.6341249999998
+            },
+            {
+              "speaker": "narrator",
+              "text": "远处的海面上，一点灯光缓慢地闪了三下，接着又闪了三下，像是在回答。",
+              "pose": "stand",
+              "id": "c07s03l09",
+              "audio": "audio/lines_v2/c07s03l09.wav",
+              "start": 1653.8341249999999,
+              "duration": 5.964771,
+              "gap": 0.24,
+              "end": 1659.7988959999998
+            },
+            {
+              "speaker": "xiaoman",
+              "text": "陶爷爷，您看，那边有船在回应，会不会就是海风号？",
+              "pose": "happy",
+              "id": "c07s03l10",
+              "audio": "audio/lines_v2/c07s03l10.wav",
+              "start": 1660.0388959999998,
+              "duration": 4.564208,
+              "gap": 0.2,
+              "end": 1664.6031039999998
+            },
+            {
+              "speaker": "tao",
+              "text": "是它的信号灯，小帆看见了，她知道灯塔还在等她。",
+              "pose": "sad",
+              "id": "c07s03l11",
+              "audio": "audio/lines_v2/c07s03l11.wav",
+              "start": 1664.8031039999998,
+              "duration": 4.32675,
+              "gap": 0.2,
+              "end": 1669.1298539999998
+            },
+            {
+              "speaker": "adou",
+              "text": "它又闪了三下，像是在说谢谢，我也想把灯晃一晃回答它。",
+              "pose": "happy",
+              "id": "c07s03l12",
+              "audio": "audio/lines_v2/c07s03l12.wav",
+              "start": 1669.3298539999998,
+              "duration": 4.773396,
+              "gap": 0.2,
+              "end": 1674.10325
+            },
+            {
+              "speaker": "tao",
+              "text": "灯塔的光有自己的规矩，我们只要让它稳稳地亮着，船长就能读懂。",
+              "pose": "happy",
+              "id": "c07s03l13",
+              "audio": "audio/lines_v2/c07s03l13.wav",
+              "start": 1674.30325,
+              "duration": 5.064313,
+              "gap": 0.2,
+              "end": 1679.367563
+            },
+            {
+              "speaker": "narrator",
+              "text": "三人靠在窗边，谁也没有说话，只有绞车平稳的转动声和海浪声陪在身旁。",
+              "pose": "happy",
+              "id": "c07s03l14",
+              "audio": "audio/lines_v2/c07s03l14.wav",
+              "start": 1679.5675629999998,
+              "duration": 6.290313,
+              "gap": 0.24,
+              "end": 1685.8578759999998
+            }
+          ],
+          "duration": 77.80504400000018,
+          "end": 1686.9478759999997
+        }
+      ],
+      "end": 1686.9478759999997,
+      "duration": 236.43167300000027
+    },
+    {
+      "number": 8,
+      "title": "黎明的归程",
+      "start": 1686.9478759999997,
+      "title_duration": 3.6,
+      "scenes": [
+        {
+          "index": 1,
+          "background": "ship",
+          "mood": "黎明归航，灯塔下的重逢",
+          "start": 1690.5478759999996,
+          "lines": [
+            {
+              "speaker": "narrator",
+              "text": "天快亮时，海风号慢慢驶进港湾，船帆被晨光染成淡金色，船身稳稳绕过礁石。",
+              "pose": "happy",
+              "id": "c08s01l01",
+              "audio": "audio/lines_v2/c08s01l01.wav",
+              "start": 1691.1978759999997,
+              "duration": 6.923646,
+              "gap": 0.24,
+              "end": 1698.1215219999997
+            },
+            {
+              "speaker": "narrator",
+              "text": "陶爷爷站在石阶上，深蓝帽子被风吹起一角，他扶着栏杆，眼睛始终望着大船。",
+              "pose": "stand",
+              "id": "c08s01l02",
+              "audio": "audio/lines_v2/c08s01l02.wav",
+              "start": 1698.3615219999997,
+              "duration": 6.472813,
+              "gap": 0.24,
+              "end": 1704.8343349999998
+            },
+            {
+              "speaker": "adou",
+              "text": "船靠岸了，您快去吧，我们帮您看着灯室，不会让它停下来。",
+              "pose": "happy",
+              "id": "c08s01l03",
+              "audio": "audio/lines_v2/c08s01l03.wav",
+              "start": 1705.0743349999998,
+              "duration": 4.82925,
+              "gap": 0.2,
+              "end": 1709.9035849999998
+            },
+            {
+              "speaker": "tao",
+              "text": "好，好，等我接回小帆，再给你们介绍这位海风号上最勇敢的船长。",
+              "pose": "happy",
+              "id": "c08s01l04",
+              "audio": "audio/lines_v2/c08s01l04.wav",
+              "start": 1710.1035849999998,
+              "duration": 5.575333,
+              "gap": 0.2,
+              "end": 1715.6789179999998
+            },
+            {
+              "speaker": "narrator",
+              "text": "一个身影从船上跑下来，紧紧抱住陶爷爷，爷孙俩的影子在晨光里靠得很近。",
+              "pose": "happy",
+              "id": "c08s01l05",
+              "audio": "audio/lines_v2/c08s01l05.wav",
+              "start": 1715.8789179999999,
+              "duration": 6.127542,
+              "gap": 0.24,
+              "end": 1722.0064599999998
+            },
+            {
+              "speaker": "xiaoman",
+              "text": "我们站远一点吧，重逢的话应该先留给他们自己说。",
+              "pose": "happy",
+              "id": "c08s01l06",
+              "audio": "audio/lines_v2/c08s01l06.wav",
+              "start": 1722.2464599999998,
+              "duration": 4.031813,
+              "gap": 0.2,
+              "end": 1726.278273
+            },
+            {
+              "speaker": "adou",
+              "text": "我以前觉得送信就是把纸交到门口，现在才知道，门口后面还连着这么多牵挂。",
+              "pose": "think",
+              "id": "c08s01l07",
+              "audio": "audio/lines_v2/c08s01l07.wav",
+              "start": 1726.478273,
+              "duration": 6.39225,
+              "gap": 0.2,
+              "end": 1732.870523
+            },
+            {
+              "speaker": "xiaoman",
+              "text": "这句话先记在心里，别当着陶爷爷的面说，他大概又要给我们盛鱼汤了。",
+              "pose": "happy",
+              "id": "c08s01l08",
+              "audio": "audio/lines_v2/c08s01l08.wav",
+              "start": 1733.0705229999999,
+              "duration": 5.543292,
+              "gap": 0.2,
+              "end": 1738.613815
+            },
+            {
+              "speaker": "narrator",
+              "text": "果然，陶爷爷很快朝他们招手，小帆站在他身旁，向两位年轻的邮递伙伴挥手致谢。",
+              "pose": "happy",
+              "id": "c08s01l09",
+              "audio": "audio/lines_v2/c08s01l09.wav",
+              "start": 1738.813815,
+              "duration": 6.895042,
+              "gap": 0.24,
+              "end": 1745.708857
+            },
+            {
+              "speaker": "tao",
+              "text": "小帆说，她在海上看见了灯塔的光，也猜出你们一定忙了一夜。",
+              "pose": "happy",
+              "id": "c08s01l10",
+              "audio": "audio/lines_v2/c08s01l10.wav",
+              "start": 1745.948857,
+              "duration": 5.124021,
+              "gap": 0.2,
+              "end": 1751.0728780000002
+            },
+            {
+              "speaker": "adou",
+              "text": "我其实没做什么，只是磨了一根木销，又解了一团绳子。",
+              "pose": "happy",
+              "id": "c08s01l11",
+              "audio": "audio/lines_v2/c08s01l11.wav",
+              "start": 1751.272878,
+              "duration": 4.350771,
+              "gap": 0.2,
+              "end": 1755.623649
+            },
+            {
+              "speaker": "narrator",
+              "text": "小帆从船上带来一小盒海盐饼干，硬塞给阿兜和小满，又向他们认真地道谢。",
+              "pose": "happy",
+              "id": "c08s01l12",
+              "audio": "audio/lines_v2/c08s01l12.wav",
+              "start": 1755.823649,
+              "duration": 6.290313,
+              "gap": 0.24,
+              "end": 1762.113962
+            },
+            {
+              "speaker": "adou",
+              "text": "我想留一块给白鹭站长，让她也尝尝海风号带来的味道。",
+              "pose": "happy",
+              "id": "c08s01l13",
+              "audio": "audio/lines_v2/c08s01l13.wav",
+              "start": 1762.353962,
+              "duration": 4.484354,
+              "gap": 0.2,
+              "end": 1766.8383159999998
+            },
+            {
+              "speaker": "tao",
+              "text": "能把小事一件件做好，就已经帮了大船一个大忙。",
+              "pose": "happy",
+              "id": "c08s01l14",
+              "audio": "audio/lines_v2/c08s01l14.wav",
+              "start": 1767.038316,
+              "duration": 4.070354,
+              "gap": 0.2,
+              "end": 1771.1086699999998
+            }
+          ],
+          "duration": 81.61079400000017,
+          "end": 1772.1586699999998
+        },
+        {
+          "index": 2,
+          "background": "return",
+          "mood": "白天返程，来路变得亲切",
+          "start": 1772.1586699999998,
+          "lines": [
+            {
+              "speaker": "narrator",
+              "text": "早饭后，阿兜和小满带着空油布袋下山，小船顺着平静的海水返回潮汐港。",
+              "pose": "stand",
+              "id": "c08s02l01",
+              "audio": "audio/lines_v2/c08s02l01.wav",
+              "start": 1772.80867,
+              "duration": 6.204479,
+              "gap": 0.24,
+              "end": 1779.0131489999999
+            },
+            {
+              "speaker": "adou",
+              "text": "这次让我来划吧，我已经知道怎么让船头不一直往左边转了。",
+              "pose": "happy",
+              "id": "c08s02l02",
+              "audio": "audio/lines_v2/c08s02l02.wav",
+              "start": 1779.253149,
+              "duration": 4.885083,
+              "gap": 0.2,
+              "end": 1784.1382319999998
+            },
+            {
+              "speaker": "xiaoman",
+              "text": "那我坐在旁边看，若你把船划进渔网区，我可会立刻接手。",
+              "pose": "happy",
+              "id": "c08s02l03",
+              "audio": "audio/lines_v2/c08s02l03.wav",
+              "start": 1784.3382319999998,
+              "duration": 4.881458,
+              "gap": 0.2,
+              "end": 1789.21969
+            },
+            {
+              "speaker": "narrator",
+              "text": "阿兜握着木桨，一下一下划得平稳，海鸥追着船尾，像在检查他的动作。",
+              "pose": "work",
+              "id": "c08s02l04",
+              "audio": "audio/lines_v2/c08s02l04.wav",
+              "start": 1789.41969,
+              "duration": 5.676708,
+              "gap": 0.24,
+              "end": 1795.096398
+            },
+            {
+              "speaker": "adou",
+              "text": "原来水上的路也没有那么可怕，只要知道自己在做什么，手就不会一直发抖。",
+              "pose": "happy",
+              "id": "c08s02l05",
+              "audio": "audio/lines_v2/c08s02l05.wav",
+              "start": 1795.336398,
+              "duration": 5.808104,
+              "gap": 0.2,
+              "end": 1801.1445019999999
+            },
+            {
+              "speaker": "xiaoman",
+              "text": "你今天可以得意一会儿，但回雨谷时，还是得先看溪水有没有退。",
+              "pose": "think",
+              "id": "c08s02l06",
+              "audio": "audio/lines_v2/c08s02l06.wav",
+              "start": 1801.344502,
+              "duration": 5.171333,
+              "gap": 0.2,
+              "end": 1806.515835
+            },
+            {
+              "speaker": "narrator",
+              "text": "他们回到港口，骑上自行车，沿原路穿过森林，雾已经散了，橡果标记清楚可见。",
+              "pose": "ride",
+              "id": "c08s02l07",
+              "audio": "audio/lines_v2/c08s02l07.wav",
+              "start": 1806.715835,
+              "duration": 6.655313,
+              "gap": 0.24,
+              "end": 1813.371148
+            },
+            {
+              "speaker": "adou",
+              "text": "你看，那棵树上的三道纹，还有我们补的箭头，原来从这边看这么明显。",
+              "pose": "happy",
+              "id": "c08s02l08",
+              "audio": "audio/lines_v2/c08s02l08.wav",
+              "start": 1813.611148,
+              "duration": 5.758313,
+              "gap": 0.2,
+              "end": 1819.369461
+            },
+            {
+              "speaker": "xiaoman",
+              "text": "那是因为你已经走过一次，认路和认字差不多，见过就会熟悉。",
+              "pose": "happy",
+              "id": "c08s02l09",
+              "audio": "audio/lines_v2/c08s02l09.wav",
+              "start": 1819.569461,
+              "duration": 5.143979,
+              "gap": 0.2,
+              "end": 1824.71344
+            },
+            {
+              "speaker": "narrator",
+              "text": "雨谷的水退了一些，两人相互提醒着通过踏石，又在风车坡向阿栗报了平安。",
+              "pose": "stand",
+              "id": "c08s02l10",
+              "audio": "audio/lines_v2/c08s02l10.wav",
+              "start": 1824.91344,
+              "duration": 6.204479,
+              "gap": 0.24,
+              "end": 1831.117919
+            },
+            {
+              "speaker": "ali",
+              "text": "灯塔的光昨晚转到了这边，我在风车顶上都看见了，你们真了不起。",
+              "pose": "happy",
+              "id": "c08s02l11",
+              "audio": "audio/lines_v2/c08s02l11.wav",
+              "start": 1831.357919,
+              "duration": 5.248958,
+              "gap": 0.2,
+              "end": 1836.606877
+            },
+            {
+              "speaker": "adou",
+              "text": "是大家一起修好的，你的橡果灯也帮了大忙，它至今还亮着呢。",
+              "pose": "happy",
+              "id": "c08s02l12",
+              "audio": "audio/lines_v2/c08s02l12.wav",
+              "start": 1836.806877,
+              "duration": 4.962833,
+              "gap": 0.2,
+              "end": 1841.76971
+            },
+            {
+              "speaker": "ali",
+              "text": "替我向白鹭站长问好，就说风车坡的路牌再也不会乱转身了。",
+              "pose": "happy",
+              "id": "c08s02l13",
+              "audio": "audio/lines_v2/c08s02l13.wav",
+              "start": 1841.96971,
+              "duration": 4.904458,
+              "gap": 0.2,
+              "end": 1846.874168
+            },
+            {
+              "speaker": "adou",
+              "text": "我一定带到，等下一次出门，我还要来喝你煮的果茶。",
+              "pose": "happy",
+              "id": "c08s02l14",
+              "audio": "audio/lines_v2/c08s02l14.wav",
+              "start": 1847.074168,
+              "duration": 4.300938,
+              "gap": 0.2,
+              "end": 1851.3751060000002
+            }
+          ],
+          "duration": 80.26643600000011,
+          "end": 1852.425106
+        },
+        {
+          "index": 3,
+          "background": "starry",
+          "mood": "回到邮局，夜色温柔，新的旅程在明天",
+          "start": 1852.425106,
+          "lines": [
+            {
+              "speaker": "narrator",
+              "text": "夜晚，阿兜终于回到顺风邮局，叮当的车铃在门口响了两声，听起来格外轻快。",
+              "pose": "ride",
+              "id": "c08s03l01",
+              "audio": "audio/lines_v2/c08s03l01.wav",
+              "start": 1853.075106,
+              "duration": 6.395875,
+              "gap": 0.24,
+              "end": 1859.470981
+            },
+            {
+              "speaker": "bailu",
+              "text": "信送到了吗？我看你围巾上沾着盐，裤脚还沾着泥，这一路应该很热闹。",
+              "pose": "happy",
+              "id": "c08s03l02",
+              "audio": "audio/lines_v2/c08s03l02.wav",
+              "start": 1859.710981,
+              "duration": 5.917979,
+              "gap": 0.2,
+              "end": 1865.62896
+            },
+            {
+              "speaker": "adou",
+              "text": "送到了，陶爷爷读了信，海风号也在今早平安回港。",
+              "pose": "happy",
+              "id": "c08s03l03",
+              "audio": "audio/lines_v2/c08s03l03.wav",
+              "start": 1865.82896,
+              "duration": 4.273021,
+              "gap": 0.2,
+              "end": 1870.101981
+            },
+            {
+              "speaker": "narrator",
+              "text": "阿兜把邮包放回桌上，将用过的绳子和工具一件件收好，又把橡果灯放在窗边。",
+              "pose": "work",
+              "id": "c08s03l04",
+              "audio": "audio/lines_v2/c08s03l04.wav",
+              "start": 1870.301981,
+              "duration": 6.338646,
+              "gap": 0.24,
+              "end": 1876.640627
+            },
+            {
+              "speaker": "xiaoman",
+              "text": "他还学会了划桨，虽然第一次划船时，小船差点自己回港。",
+              "pose": "happy",
+              "id": "c08s03l05",
+              "audio": "audio/lines_v2/c08s03l05.wav",
+              "start": 1876.880627,
+              "duration": 4.826729,
+              "gap": 0.2,
+              "end": 1881.707356
+            },
+            {
+              "speaker": "adou",
+              "text": "你也好不到哪里去，第一次修风车时，脸上全是灰，像一颗巧克力果子。",
+              "pose": "happy",
+              "id": "c08s03l06",
+              "audio": "audio/lines_v2/c08s03l06.wav",
+              "start": 1881.907356,
+              "duration": 5.780188,
+              "gap": 0.2,
+              "end": 1887.687544
+            },
+            {
+              "speaker": "bailu",
+              "text": "好了，两个小功臣，先吃饭吧，明天的信件明天再整理。",
+              "pose": "happy",
+              "id": "c08s03l07",
+              "audio": "audio/lines_v2/c08s03l07.wav",
+              "start": 1887.887544,
+              "duration": 4.728542,
+              "gap": 0.2,
+              "end": 1892.616086
+            },
+            {
+              "speaker": "narrator",
+              "text": "窗外的星星一颗颗亮起来，远处的灯塔光越过海湾，在夜空中慢慢转动。",
+              "pose": "stand",
+              "id": "c08s03l08",
+              "audio": "audio/lines_v2/c08s03l08.wav",
+              "start": 1892.816086,
+              "duration": 5.859208,
+              "gap": 0.24,
+              "end": 1898.6752940000001
+            },
+            {
+              "speaker": "adou",
+              "text": "站长，我以后遇到做不到的事，可以先请人帮忙吗？",
+              "pose": "think",
+              "id": "c08s03l09",
+              "audio": "audio/lines_v2/c08s03l09.wav",
+              "start": 1898.9152940000001,
+              "duration": 4.089625,
+              "gap": 0.2,
+              "end": 1903.0049190000002
+            },
+            {
+              "speaker": "bailu",
+              "text": "当然可以，邮局从来不是让一个人把所有路都走完的地方。",
+              "pose": "happy",
+              "id": "c08s03l10",
+              "audio": "audio/lines_v2/c08s03l10.wav",
+              "start": 1903.204919,
+              "duration": 4.565021,
+              "gap": 0.2,
+              "end": 1907.76994
+            },
+            {
+              "speaker": "xiaoman",
+              "text": "下次出远门还给我留个座位，明天我先帮你补好旧邮袋。",
+              "pose": "happy",
+              "id": "c08s03l11",
+              "audio": "audio/lines_v2/c08s03l11.wav",
+              "start": 1907.96994,
+              "duration": 4.642604,
+              "gap": 0.2,
+              "end": 1912.6125439999998
+            },
+            {
+              "speaker": "adou",
+              "text": "那我先把每一个夹层都摸一遍，说不定还能找到一张忘记寄出的明信片。",
+              "pose": "happy",
+              "id": "c08s03l12",
+              "audio": "audio/lines_v2/c08s03l12.wav",
+              "start": 1912.812544,
+              "duration": 5.540938,
+              "gap": 0.2,
+              "end": 1918.353482
+            },
+            {
+              "speaker": "bailu",
+              "text": "找到以后记得先登记，可别让邮局的小秘密跟着你们去旅行。",
+              "pose": "happy",
+              "id": "c08s03l13",
+              "audio": "audio/lines_v2/c08s03l13.wav",
+              "start": 1918.5534819999998,
+              "duration": 4.699542,
+              "gap": 0.2,
+              "end": 1923.2530239999999
+            },
+            {
+              "speaker": "adou",
+              "text": "后座一直有你的位置，叮当也准备好了，只要明天的风一吹，我们就出发。",
+              "pose": "happy",
+              "id": "c08s03l14",
+              "audio": "audio/lines_v2/c08s03l14.wav",
+              "start": 1923.453024,
+              "duration": 5.758313,
+              "gap": 0.2,
+              "end": 1929.211337
+            }
+          ],
+          "duration": 77.836231,
+          "end": 1930.261337
+        }
+      ],
+      "end": 1930.261337,
+      "duration": 243.3134610000002
+    }
+  ],
+  "opening_duration": 11.0,
+  "ending_duration": 13.0,
+  "duration": 1943.261337,
+  "speech_duration": 1783.0213369999992
+}
