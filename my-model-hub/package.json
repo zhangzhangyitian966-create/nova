@@ -1,0 +1,53 @@
+{
+  "name": "dsh-my-model-hub",
+  "version": "0.1.0",
+  "description": "我的模型中心 —— DeepSeek Harness 插件：聚合免费模型与自有 API Key 渠道，支持备用链降级、用量统计与本机 OpenAI 兼容接口。",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "src",
+    "scripts",
+    "test",
+    "安装插件-Windows.cmd",
+    "安装插件-macOS-Linux.sh",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "check": "node --check index.js && node --check client.js",
+    "doctor": "node scripts/doctor.mjs",
+    "install:dsh": "node scripts/install.mjs",
+    "pack:local": "npm pack"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "llm",
+    "free-model"
+  ],
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-settings"
+      ]
+    }
+  },
+  "license": "MIT"
+}
