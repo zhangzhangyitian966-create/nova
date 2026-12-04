@@ -1,0 +1,52 @@
+{
+  "name": "dsh-my-model-hub",
+  "version": "0.1.0",
+  "description": "我的模型中心：DSH 免费模型、自有 OpenAI 兼容渠道、备用链、用量统计与本机网关",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "src",
+    "scripts",
+    "test",
+    "安装插件-Windows.cmd",
+    "安装插件-macOS-Linux.sh",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "check": "node --check index.js && node --check client.js && for f in src/*.js; do node --check \"$f\"; done",
+    "install:dsh": "node scripts/install.mjs --profile web",
+    "doctor": "node scripts/doctor.mjs",
+    "pack:local": "npm pack --pack-destination ."
+  },
+  "keywords": ["dsh", "dsh-plugin", "llm", "openai-compatible", "model-router"],
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["@deepseek-ai/dsh-client-ui-settings"]
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": ">=4.0.0"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/cordis": { "optional": true }
+  },
+  "license": "MIT"
+}
